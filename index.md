@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/tricholoma_portentosum_05_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+30.11.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Schwarzfaserige Ritterling *Tricholoma portentosu*m. Er ist zweifellos der geschmacklich beste aller Ritterlinge, aber leider ausgeprochen selten und daher als gefährdete Art zu schonen. In der Rhein-Main-Ebene hat er seit vielen Jahren einen zuverlässigen Stammplatz, den wir nicht verraten wollen, um seinen Bestand zu schützen. Es handelt sich um einen Standort unter Kiefern. (Dieter Gewalt) [Mehr lesen >](/pilze/tricholoma-portentosum-schwarzfaseriger-ritterling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/gomphidius_roseus_03_eh.jpeg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 24.11.2026: Zu den wenigen Röhrlingen, die einen Ring am Stiel haben, gehört unser aktueller [Fundkorbpilz](AA "Glossar-"), der Butter-Röhrling *Suillus luteus*. Man findet ihn in der Nähe von Kiefern, mit denen er eine [Mykorrhiza](<Mykorrhiza "Glossar">) eingeht, eine Lebensgemeinschaft zum beiderseitigen Vorteil. Er ist zwar ein recht schmackhafter und viel gesammelter Speisepilz, aber nicht immer leicht von seiner unsympathischen Schleimschicht zu befreien. Er wird auch Schmierling, Schmalzling, Rotzling, Pomeisl oder Pömke genannt. (Dieter Gewalt) [Mehr lesen >](/pilze/suillus-luteus-butter-röhrling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/tricholoma_equestre_02_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-23.11.2026: Ob der Grünling *Tricholoma equestre* ein problemloser guter Speisepilz oder ein gefährlicher Giftpilz und Verursacher der Rhabdomyolyse ist, weiß zur Zeit wohl niemand verbindlich einzuschätzen. Er ist jedenfalls unser aktueller [Fundkorbpilz](AA "Glossar-") und in ganz Mitteleuropa eine stark gefährdete Art. Um so erfreulicher seine seit mehreren Jahren massenhaften Vorkommen in einem Kiefernareal bei Rödermark-Waldacker, wo wir ihn gestern bei einer pilzkundlichen Führung am Abhang zu einem Anglerteich wieder zahlreich und steif gefroren gefunden haben. Speisepilzsammler werden wegen der Panikmache um seine angeblich lebensbedrohliche Giftigkeit sicher nicht zu seiner Ausrottung beitragen. (Dieter Gewalt) [Mehr lesen >](/pilze/tricholoma-equestre-grünling)
 
 <div style="clear:  both"></div>
 
