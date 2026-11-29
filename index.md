@@ -11,18 +11,18 @@ footer_scripts:
  {% include pilzsuche.html %} 
 
 Neuer Exkursionstermin:\
-**Der Wald und seine Pilze im November** am **Sonntag, 29. November 2026**, 10:00 Uhr\
+**Der Weihnachtswald und seine Pilze** am **Samstag, 26. Dezember 2026**, 10:00 Uhr\
 Hier geht's [zur Anmeldung >](/termine)
 
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/pholiotina-arrhenii-2022-10-07-de-he-niedernhausen-rhein-main-theater-1.jpg" nocrop=true %}
+{% include bild.html datei="/bilder/ascocoryne_inflata_02_cw.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/exidia_thuretiana_01_vs.jpg" nocrop=true %}
-{% include bild.html datei="/bilder/lepiota_ignivolvata_04_md.png" nocrop=true %}
-{% include bild.html datei="/bilder/marasmiellus_candidus_01_wi.png" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Exidia thuretiana](/pilze/exidia-thuretiana-weißlicher-drüsling) - - - - - - - - - - - - - - [Lepiota ignivolvata](/pilze/lepiota-ignivolvata-beschuhter-schirmling) - - - - - - - - - - - - [Marasmiellus candidus](/pilze/marasmiellus-candidus-weißer-zwergschwindling)
+[Pholiotina arrhenii](/pilze/pholiotina-arrhenii-rotbräunlicher-glockenschüppling) - - - - - - - - - - - - - - [Ascocoryne inflata](/pilze/ascocoryne-inflata-orangeroter-gallertbecher) - - - - - - - - - - - - [Exidia thuretiana](/pilze/exidia-thuretiana-weißlicher-drüsling)
 
 **Aktueller Fundkorbpilz:**
 
