@@ -1,6 +1,6 @@
 ---
-aktivitaet: Der Wald und seine Pilze im November
-zeit: 2026-11-29T10:00:52.731Z
+aktivitaet: Der Weihnachtswald und seine Pilze
+zeit: 2026-12-26T10:00:52.731Z
 bis: ""
 anmeldung_offen: true
 anmeldung_noetig: true
@@ -8,6 +8,6 @@ published: true
 bilder:
   - /bilder/einsteiger_01_dg.jpg
 ---
-Ein Wald ist mehr als nur eine großflächige Ansammlung von Bäumen. Er ist ein funktionierendes System von Abhängigkeiten und Wechselwirkungen, in dem Pilze eine besondere Rolle spielen. Den Teilnehmern an dieser Exkursion wird dies vor Augen geführt, es werden aber auch die Gefahren aufgezeigt, die dieses Biotop bedrohen. Wir lernen eine nicht geringe Anzahl an Pilzarten kennen und Speisepilze dürfen natürlich auch gesammelt werden. Wer möchte, bringt Körbchen und Messer mit.
+Warum nicht mal einen der Weihnachtsfeiertage zu einem Waldspaziergang nutzen? Zumal uns die Wetterfrösche wieder einen milden Winter angekündigt haben. Im vergangenen Jahr hatten wir Ende Dezember noch knackige Steinpilze, eine prächtige Krause Glucke sowie Maronenröhrlinge und Frostschnecklinge im Korb! Pilze sind zu allen Jahreszeiten ein spannendes Thema und immer für Überraschungen gut.
 
-Die Teilnahmegebühr beträgt 25 Euro, Kinder kostenlos. Eine Teilnahme ist nur nach bestätigter Anmeldung möglich. Der Treffpunkt wird in der Teilnahmebestätigung mitgeteilt.
+Die Teilnahmegebühr für die etwa dreistündige Wanderung beträgt 25 Euro. Begleitende Kinder sind natürlich kostenlos. Eine Teilnahme ist nur nach bestätigter Anmeldung möglich. Der Treffpunkt wird in der Anmeldebestätigung mitgeteilt.
