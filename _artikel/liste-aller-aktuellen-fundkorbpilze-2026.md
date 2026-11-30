@@ -3,7 +3,9 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-30.11.2026: [Tricholoma portentosum - Schwarzstreifiger Ritterling](/pilze/tricholoma-portentosum-schwarzfaseriger-ritterling)  
+01.12.2026: [Gyromitra infula - Bischofsmütze](/pilze/gyromitra-infula-bischofsmütze)
+
+30.11.2026: [Tricholoma portentosum - Schwarzstreifiger Ritterling](/pilze/tricholoma-portentosum-schwarzfaseriger-ritterling)\
 29.11.2026: [Suillus bovinus - Kuhröhrling](/pilze/suillus-bovinus-kuhröhrling)\
 28.11.2026: [Gomphidius roseus - Rosenroter Schmierling](<Gomphidius roseus - Rosenroter Schmierling>)\
 27.11.2026: [Mycena flavescens - Olivgelber Helmling](/pilze/mycena-flavescens-olivgelber-helmling)\
