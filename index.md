@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/gyromitra_infula_04_ii.jpg" %}
+{% include abbildung_ende.html %}
+
+01.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") verdankt seinen Namen der Hutform: Der gelb- bis kastanienbraune Hut der Bischofsmütze *Gyromitra infula* ist meist in zwei bis vier Zipfel gefaltet und sitzt auf einem blasseren, gefurchten Stiel. Sie ist ein typischer Spätherbstpilz, der bis in den Dezember hinein gefunden werden kann. Ich war erfreut, gleich mehrere 20 cm große Exemplare in dem „durchforsteten“ Fichtenwald zu finden. Da sie recht selten ist, gilt: Nur ansehen, nicht ernten! (Ulrike Wegner) [Mehr lesen >](/pilze/gyromitra-infula-bischofsmütze)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/tricholoma_portentosum_05_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 25.11.2026: Manche Pilze haben Spitznamen, die unter Amateurmykologen geläufiger sind als ihre offiziellen Namen. Zu ihnen gehört der Zitronenblättrige Täubling *Russula sardonia*, unser aktueller [Fundkorbpilz](AA "Glossar-"). Seinen Spitznamen „Säufernase“ verdankt er seinem mehr oder weniger violett gefärbten Stiel. Er ist zur Zeit in vielen Wäldern zu finden und zählt zu den sehr scharfen Täublingen, die in der Küche nichts verloren haben. (Dieter Gewalt) [Mehr lesen >](/pilze/russula-sardonia-zitronenblättriger-täubling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/suillus_luteus_01_gg.jpg" %}
-{% include abbildung_ende.html %}
-
-24.11.2026: Zu den wenigen Röhrlingen, die einen Ring am Stiel haben, gehört unser aktueller [Fundkorbpilz](AA "Glossar-"), der Butter-Röhrling *Suillus luteus*. Man findet ihn in der Nähe von Kiefern, mit denen er eine [Mykorrhiza](<Mykorrhiza "Glossar">) eingeht, eine Lebensgemeinschaft zum beiderseitigen Vorteil. Er ist zwar ein recht schmackhafter und viel gesammelter Speisepilz, aber nicht immer leicht von seiner unsympathischen Schleimschicht zu befreien. Er wird auch Schmierling, Schmalzling, Rotzling, Pomeisl oder Pömke genannt. (Dieter Gewalt) [Mehr lesen >](/pilze/suillus-luteus-butter-röhrling)
 
 <div style="clear:  both"></div>
 
