@@ -12,6 +12,4 @@ Warum nicht mal einen der Weihnachtsfeiertage zu einem Waldspaziergang nutzen? Z
 
 Die Teilnahmegebühr für die etwa dreistündige Wanderung beträgt 25 Euro. Begleitende Kinder sind natürlich kostenlos. Eine Teilnahme ist nur nach bestätigter Anmeldung möglich. Der Treffpunkt wird in der Anmeldebestätigung mitgeteilt.
 
-- - -
 
-* Langfristmodelle zeigen milde Tendenz. Sowohl der Deutsche Wetterdienst (DWD) als auch das europäische Wettermodell (ECMWF) und das US-Modell rechnen für den Dezember 2026 in Deutschland insgesamt mit leicht überdurchschnittlichen Temperaturen. Für die Weihnachtswoche selbst schwächt sich dieser Wärmeüberschuss laut den Modellen zwar etwas ab, das Niveau bleibt im Südwesten und im ohnehin milden Rhein-Main-Gebiet aber voraussichtlich im leichten Plusbereich.
