@@ -77,3 +77,25 @@ Links zu Risspilzporträts im Fundkorb:
 [Inocybe pisciodora = Fischgeruch-Risspilz](/pilze/inocybe-pisciodora-fischgeruch-risspilz) (jetzt: Inosperma pisciodora)\
 [Inocybe queletii = Weißtannen-Frühlingsrisspilz](/pilze/inocybe-queletii-weißtannen-frühlingsrisspilz)\
 [Inocybe rimosa = Kegeliger Risspilz](/pilze/inocybe-rimosa-kegeliger-risspilz) (jetzt: Pseudosperma rimosa)
+
+- - -
+
+## Anhang von Dr. Ditte Baldini
+
+Gattung (Genus **Mallocybe** (Kuyper) Matheny, Vizzini & Esteve-Rav.\
+**Cheilozystiden:** dünnwandig, ohne Kristallschopf, öfter aus mehr als einem Element bestehend und terminales Element meist größer als die übrigen, direkt aus den Hyphen der Lamellentrama entstehend - **Pleurozystiden:** fehlend - **Basidien:** überwiegend mehr oder weniger ein braunes Pigment enthaltend - **Lamellen:** meist breit angewachsen und nicht bauchig - **Stiel:** im allg. relativ kurz, z.T. sogar oft kürzer als Hut breit, und meist hohl - **Hutoberfläche:** von fast glatt, filzig, wollig bis mehr oder weniger schuppig - **Geruch:** oft unauffällig, aber nicht spermatisch - **Sporen:** meist mit stumpfem Apex, oft (sub)ellipsoid oder  bohnenförmig - **Typus-Art:** *Mallocybe terrigena (Fr.) Kuyper*
+
+Gattung/Genus **Inosperma** (Kühner) Matheny & Esteve-Rav.\
+**Basidien:** hyalin oder mehr oder weniger ein gelblichbraunes Pigment enthaltend - **Cheilozystiden:** dünnwandig, ohne Kristallschopf - **Pleurozystiden:** fehlend - **Sporen:** glatt, meist mit kleinem Apiculus, oft mit stumpfem Apex, meist (sub)ellipsoid, beinahe eiförmig oder bohnenförmig - **Hut:** filzig, eingewachsen faserig, wollig, schuppig bis sparrig-schuppig - **Geruch:** unterschiedlich, teilweise nach Honig, Wanzen, intensiv süßlich oder unangenehm nach Fisch aber nicht spermatisch - **Typus-Art:** *Inosperma calamistratum* (Fr. : Fr.) Matheny & Esteve-Rav.
+
+Gattung/Genus **Pseudosperma** Matheny & Esteve-Rav.\
+**Basidien:** nur gelegentlich ein gelblichbraunes Pigment enthaltend
+**Cheilozystiden:** dünnwandig, ohne Kristallschopf - **Pleurozystiden:** fehlend - **Sporen:** glatt; mit kleinem Apiculus, meist mit stumpfem Apex, meist (sub)ellipsoid, mehr oder weniger bohnenförmig oder eiförmig - **Hut:** radialfaserig, meist rimos oder fibrillos - **Geruch:** teilweise spermatisch oder aromatisch, oder süßlich nach Honig, aber auch unauffällig - **Typus-Art:** *Pseudosperma sororium* (Kauffman) Matheny & Esteve-Rav.
+
+Gattung/Genus **Inocybe** (Fr. : Fr. ) Fr. , **glattsporige Arten**\
+Achtung: der Unterschied zwischen glattsporigen und höckersporigen Arten ist fließend (siehe *Inocybe lacera* oder *Inocybe pluppiana*).\
+**Sporen:** glatt - **Basidien:** in der Regel ohne (gelblich-)braunes Pigment - **Cheilozystiden:** meist dickwandig, mit Kristallschopf oder amorphen Kappen (Metuloide) - **Pleurozystiden:** bei den meisten Arten vorhanden; nur bei einigen wenigen Arten sind Pleurozystiden spärlich vorhanden oder sie fehlen ganz - **Stiel:** nur oben oder bis weiter unten oder ganz bereift, mit metuloiden oder dünnwandigen Zystiiden. - **Geruch:** oft mehr oder weniger intensiv spermatisch - **Typus-Art** der Gattung Inocybe: *Inocybe relicina* (Fr. : Fr.) Quél.
+
+Gattung /Genus **Inocybe** (Fr. : Fr. ) Fr., **höckersporige Arten**\
+Achtung: der Unterschied zwischen glattsporigen und höckersporigen Arten ist fließend (siehe *Inocybe lacera* oder *Inocybe pluppiana*).\
+**Sporen:** höckerig - **Basidien:** in der Regel ohne (gelblich-)braunes Pigment - **Cheilozystiden:** meist dickwandig, mit Kristallschopf oder amorphen Kappen (Metuloide) - **Pleurozystiden:** bei den meisten Arten vorhanden; nur bei einigen wenigen Arten sind Pleurozystiden spärlich vorhanden oder sie fehlen ganz - **Stiel:** nur oben oder bis weiter unten oder ganz bereift, mit metuloiden oder dünnwandigen Zystiiden. - **Geruch:** oft mehr oder weniger intensiv spermatisch - **Typus-Art** der Gattung Inocybe: *Inocybe relicina* (Fr. : Fr.) Quél.
