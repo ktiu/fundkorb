@@ -3,6 +3,7 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
+02.12.2026: [Mycena stipata - Büscheliger Nitrathelmling](/pilze/mycena-stipata-büscheliger-nitrathelmling)  
 01.12.2026: [Gyromitra infula - Bischofsmütze](/pilze/gyromitra-infula-bischofsmütze)
 
 30.11.2026: [Tricholoma portentosum - Schwarzstreifiger Ritterling](/pilze/tricholoma-portentosum-schwarzfaseriger-ritterling)\
