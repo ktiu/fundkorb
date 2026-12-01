@@ -13,7 +13,7 @@ literatur:
   - text: "Meinhard Moser (1983): Die Röhrlinge und Blätterpilze - Kleine
       Kryptogamenflora IIb/2, Seite 311 - 331"
 ---
-Risspilze (*Inocybaceae*) sind eine schwierige Familie, mit der sich nur wenige Pilzfreunde befassen wollen. Für Speisepilzsammler sind sie ohne Bedeutung. Da fast alle giftig sind, sollte man zumindest so viel über sie wissen, damit sie nicht versehentlich im Sammelkorb für Speisepilze landen. Einige werden in der Literatur sogar als tödlich giftig bezeichnet. 
+Die Risspilzverwandtschaft (*Inocybaceae*) ist eine schwierige Familie, mit der sich nur wenige Pilzfreunde befassen wollen. Für Speisepilzsammler ist sie ohne Bedeutung. Da fast alle Arten giftig sind, sollte man zumindest so viel über sie wissen, damit sie nicht versehentlich im Sammelkorb für Speisepilze landen. Einige werden in der Literatur sogar als tödlich giftig bezeichnet. 
 
 Der Name Risspilz bezieht sich auf die häufig vom Rand her aufgerissene Huthaut, was allerdings kein Alleinstellungsmerkmal für die Gattung ist. Rissige Hutränder kommen auch in anderen Gattungen vor. Grauweißliche bis graue Lamellen, die bei Reife der Fruchtkörper durch ausfallendes Sporenpulver allmählich braun werden (siehe nachfolgendes Foto), sind in Verbindung mit anderen Eigenschaften schon eher ein richtungsweisendes Merkmal.
 
