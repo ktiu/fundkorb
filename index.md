@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/mycena_stipata_-01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+02.12.2026: Es gibt eine ganze Anzahl nitrös oder ähnlich riechender Helmlinge und einer davon ist heute aktueller [Fundkorbpilz](AA "Glossar-"). Es ist der Büschelige Nitrathelmling *Mycena stipata*, der in vielhütigen Büscheln an totem Nadelholz erscheint und in entsprechenden Wäldern ziemlich häufig ist. Wenn die Hutfarbe in etwa mit der unserer abgebildeten Gruppe übereinstimmt, ist zumindest die Wahrscheinlichkeit einer korrekten Bestimmung hoch. Um ganz sicher zu gehen muss mikroskopiert werden. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-stipata-büscheliger-nitrathelmling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/gyromitra_infula_04_ii.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 26.11.2026: Es ist erstaunlich, wie viele Pilze man zur Zeit in unseren Wäldern finden kann. Sie sind allerdings alle „schockgefroren“. Wie auch unser aktueller [Fundkorbpilz](AA "Glossar-") bei unserer letzten pilzkundlichen Führung, der Seifenritterling *Tricholoma saponaceum*. Optisch fällt er durch seinen helleren Hutrand auf, der auffällige Seifengeruch ist in gefrorenem Zustand jedoch nicht wahrnehmbar. (Dieter Gewalt) [Mehr lesen >](/pilze/tricholoma-saponaceum-seifenritterling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/russula_sardonia_02_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-25.11.2026: Manche Pilze haben Spitznamen, die unter Amateurmykologen geläufiger sind als ihre offiziellen Namen. Zu ihnen gehört der Zitronenblättrige Täubling *Russula sardonia*, unser aktueller [Fundkorbpilz](AA "Glossar-"). Seinen Spitznamen „Säufernase“ verdankt er seinem mehr oder weniger violett gefärbten Stiel. Er ist zur Zeit in vielen Wäldern zu finden und zählt zu den sehr scharfen Täublingen, die in der Küche nichts verloren haben. (Dieter Gewalt) [Mehr lesen >](/pilze/russula-sardonia-zitronenblättriger-täubling)
 
 <div style="clear:  both"></div>
 
