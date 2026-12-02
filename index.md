@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/lepista_sordida_04_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+03.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Schmutzige Rötelritterling *Lepista sordida*, der sich zur Zeit trotz frostiger Nächte in der Grünanlage an der Dietzenbacher Rodgaustraße wohlzufühlen scheint. „Schmutzig“ bezieht sich auf die Farbe, die nicht so schön violett ist wie beim [Violetten Rötelritterling](/pilze/lepista-nuda-violetter-rötelritterling). Auch im Speisewert kann er mit diesem nicht mithalten. (Dieter Gewalt) [Mehr lesen >](/pilze/lepista-sordida-schmutziger-rötelritterling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/mycena_stipata_-01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 27.11.2026: Etwa 130 Helmlingsarten sind in Deutschland nachgewiesen, aber nur wenige optisch sicher zu erkennen. Manchmal hilft die Nase wie bei unserem aktuellen [Fundkorbpilz](AA "Glossar-"), dem Olivgelben Helmling *Mycena flavescens*. Dass er sehr lange dünne Stiele hat, reicht da nicht aus, sein Geruch nach Kartoffeln ist schon zielführender. Im Zweifelsfall sollte man die Stielbasis zerquetschen, damit er deutlicher wird. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-flavescens-olivgelber-helmling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/tricholoma_saponaceum_01_nk.jpg" %}
-{% include abbildung_ende.html %}
-
-26.11.2026: Es ist erstaunlich, wie viele Pilze man zur Zeit in unseren Wäldern finden kann. Sie sind allerdings alle „schockgefroren“. Wie auch unser aktueller [Fundkorbpilz](AA "Glossar-") bei unserer letzten pilzkundlichen Führung, der Seifenritterling *Tricholoma saponaceum*. Optisch fällt er durch seinen helleren Hutrand auf, der auffällige Seifengeruch ist in gefrorenem Zustand jedoch nicht wahrnehmbar. (Dieter Gewalt) [Mehr lesen >](/pilze/tricholoma-saponaceum-seifenritterling)
 
 <div style="clear:  both"></div>
 
