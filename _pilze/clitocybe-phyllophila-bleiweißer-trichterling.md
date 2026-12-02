@@ -32,9 +32,9 @@ Bleiweiße Trichterlinge wachsen [saprobiontisch](saprobiontisch "Glossar") und 
 Trichterlinge mit glanzlos weißen, firnisartig bereiften Hüten sind giftig. Sie enthalten das Nervengift *Muscarin*, das nach relativ kurzer Latenzzeit (bis zu 4 Stunden) Symptome wie Speichel- und Tränenfluss, Schweißausbruch, Pupillenverengung, Erbrechen, Durchfall und Kreislaufstörungen verursacht. In schweren Fällen kann eine Vergiftung infoge Herzversagens tödlich enden. Gerade bei weißen bis weißlichen Pilzen, von leicht erkennbaren Champignons einmal abgesehen, ist äußerste Vorsicht geboten. Sie sollten von weniger erfahrenen Pilzfreunden nicht gesammelt werden und auch bei Champignons ist auf die magen-/darmgiftigen [Karbol-Champignons](/pilze/agaricus-xanthoderma-karbolchampignon) zu achten.
 
 Unter den Verwechlungsmöglichkeiten sei hier nur eine kleine Auswahl erwähnt:\
-Rinnigbereifter Trichterling, Feldtrichterling *Clitocybe dealbata*\
-Wachsstieliger Trichterling *Clitocybe candicans*\
+[Rinnigbereifter Trichterling, Feldtrichterling *Clitocybe dealbata*](/pilze/clitocybe-dealbata-rinnigbereifter-trichterling-feldtrichterling)\
+[Wachsstieliger Trichterling *Clitocybe candicans*](/pilze/clitocybe-candicans-wachsstieliger-trichterling)\
 Weißer Holztrichterling *Clitocybe truncicola*\
 Ranziger Trichterling *Clitocybe phaeophthalma*\
 [Weißer Rasling *Clitopilus prunulus*](/pilze/clitopilus-prunulus-mehlräsling)\
-Mehlräsling *Lyophyllum connatum*
+[Mehlräsling *Lyophyllum connatum*](/pilze/lyophyllum-connatum-weißer-büschelrasling)
