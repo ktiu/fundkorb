@@ -37,4 +37,4 @@ Die kreideweißen firnisartig bereiften, mittig vertieften Hüte werden bis zu 4
 
 Wie auch andere Trichterlinge (und Arten diverser anderer Gattungen) enthält der Rinnigbereifte Trichterling Muscarin in beträchtlichen Konzentrationen. Dieser Giftstoff verursacht Schweißausbrüche, Sehstörungen, Tränenfluss, Übelkeit, Erbrechen, Magen-Darm-Koliken, in schweren Fällen Tod durch Kreislaufversagen. Die Wirkung ist auch unter dem Namen PSL-Syndrom bekannt (engl.: perspiration, salivation, lacrimation). 
 
-Es sollte noch angemerkt werden, dass um die Namen und die Zuordnung unseres Pilzes zur Zeit ziemliche Verwirrung herrscht.
+Es sollte noch angemerkt werden, dass um die Namen und die Zuordnung unseres Pilzes zur Zeit ziemliche Verwirrung herrscht. Verwechselt werden könnte er vor allem mit dem [Bleiweißen Trichterling *Clitocybe phyllophila*](/pilze/clitocybe-phyllophila-bleiweißer-trichterling) und dem [Wachsstieligen Trichterling *Clitocybe candicans*](/pilze/clitocybe-candicans-wachsstieliger-trichterling).
