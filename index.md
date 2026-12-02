@@ -22,7 +22,7 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include bild.html datei="/bilder/ascocoryne_inflata_02_cw.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Cheimonophyllum candissimum](/pilze/cheimonophyllum-candidissimum-weißer-kreideseitling) - - - - - - - - - - - - [Pholiotina arrhenii](/pilze/pholiotina-arrhenii-rotbräunlicher-glockenschüppling) - - - - - - - - - - - - [Ascocoryne inflata](/pilze/ascocoryne-inflata-orangeroter-gallertbecher)
+[Cheimonophyllum candissimum](/pilze/cheimonophyllum-candidissimum-weißer-kreideseitling) - - - - - - - - - - [Pholiotina arrhenii](/pilze/pholiotina-arrhenii-rotbräunlicher-glockenschüppling) - - - - - - - - - - - [Ascocoryne inflata](/pilze/ascocoryne-inflata-orangeroter-gallertbecher)
 
 **Aktueller Fundkorbpilz:**
 
