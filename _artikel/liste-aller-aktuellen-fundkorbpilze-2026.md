@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-03.12.2026: [Lepista sordida - Schmutziger Rötelritterling](/pilze/lepista-sordida-schmutziger-rötelritterling)  
+04.12.2026: [Mycena galericulata - Rosablättriger Helmling](/pilze/mycena-galericulata-rosablättriger-helmling)  
+03.12.2026: [Lepista sordida - Schmutziger Rötelritterling](/pilze/lepista-sordida-schmutziger-rötelritterling)\
 02.12.2026: [Mycena stipata - Büscheliger Nitrathelmling](/pilze/mycena-stipata-büscheliger-nitrathelmling)\
 01.12.2026: [Gyromitra infula - Bischofsmütze](/pilze/gyromitra-infula-bischofsmütze)
 
