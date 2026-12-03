@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/mycena_galericulata_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+04.12.2026: Das Holz, an dem manche Pilze wachsen, ist nicht immer auf den ersten Blick zu erkennen. Es können morsche oder faulende Teile sein, die im Boden verborgen sind. So auch bei unserem aktuellen [Fundkorbpilz](AA "Glossar-"), dem Rosablättrigen Helmling *Mycena galericulata*. Es handelt sich um seine sehr häufige Art, die auch immer wieder in unserer Dietzenbacher Parkanlage erscheint. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-galericulata-rosablättriger-helmling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/lepista_sordida_04_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 28.11.2026: Am Anglerteich Waldacker (Landkreis Offenbach) ist unser aktueller [Fundkorbpilz](AA "Glossar-"), der Rosenrote Schmierling *Gomphidius roseus*, seit Jahrezehnten zuverlässig zu finden. Der hübsche kleine Pilz erfreut durch seine rosenrote Hutfarbe und seine attraktive Gestalt nicht nur das Auge, er ist auch essbar und schmackhaft. Dem Genuss in der Küche haben Natürschützer allerdings einen Riegel vorgeschoben. In Roten Listen ist er in Stufe 3 (im Bestand gefährdet) ausgewiesen. (Dieter Gewalt) [Mehr lesen >](/pilze/gomphidius-roseus-rosenroter-schmierling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/mycena_flavescens_01_cw.jpg" %}
-{% include abbildung_ende.html %}
-
-27.11.2026: Etwa 130 Helmlingsarten sind in Deutschland nachgewiesen, aber nur wenige optisch sicher zu erkennen. Manchmal hilft die Nase wie bei unserem aktuellen [Fundkorbpilz](AA "Glossar-"), dem Olivgelben Helmling *Mycena flavescens*. Dass er sehr lange dünne Stiele hat, reicht da nicht aus, sein Geruch nach Kartoffeln ist schon zielführender. Im Zweifelsfall sollte man die Stielbasis zerquetschen, damit er deutlicher wird. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-flavescens-olivgelber-helmling)
 
 <div style="clear:  both"></div>
 
