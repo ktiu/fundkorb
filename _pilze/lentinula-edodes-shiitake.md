@@ -20,7 +20,7 @@ literatur:
   - url: https://eatsmarter.de/lexikon/warenkunde/pilze/shiitake-pilze
 ---
 {% include abbildung_start.html stil="mittel" %}
-{% include bild.html datei="/bilder/lentinula_edodes_03_wi.jpg" %}
+{% include bild.html datei="/bilder/lentinula_edodes_01_rmd.jpeg" %}
 {% include abbildung_ende.html legende="Foto: Rose Marie Dähncke (aufgenommen im Pilzgarten Hornberg)" %}
 
 Shiitake ist keine einheimische Pilzart. Sie stammt aus Ostasien, wo sie an totem hartem Laubholz wie Eichen, Buchen, Birken, etc. wächst, vor allem aber an Scheinkastanie (*Castanopsis*, Shii-Baum). Dieser Baum hat dem Pilz auch seinen Namen gegeben: Shii + Take (Pilz) = Shiitake.
