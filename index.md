@@ -17,12 +17,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/tympanis_alnea_01_cw.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/cheimonophyllum_candidissimum_01_cw.png" nocrop=true %}
 {% include bild.html datei="/bilder/pholiotina-arrhenii-2022-10-07-de-he-niedernhausen-rhein-main-theater-1.jpg" nocrop=true %}
-{% include bild.html datei="/bilder/ascocoryne_inflata_02_cw.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Cheimonophyllum candissimum](/pilze/cheimonophyllum-candidissimum-weißer-kreideseitling) - - - - - - - - - [Pholiotina arrhenii](/pilze/pholiotina-arrhenii-rotbräunlicher-glockenschüppling) - - - - - - - - - - [Ascocoryne inflata](/pilze/ascocoryne-inflata-orangeroter-gallertbecher)
+[Tympanis alnea](/pilze/tympanis-alnea-erlen-büschelbecherling) - - - - - - - - - - [Cheimonophyllum candissimum](/pilze/cheimonophyllum-candidissimum-weißer-kreideseitling) - - - - - - - - - [Pholiotina arrhenii](/pilze/pholiotina-arrhenii-rotbräunlicher-glockenschüppling)
 
 **Aktueller Fundkorbpilz:**
 
