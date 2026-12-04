@@ -14,12 +14,11 @@ hauptbild:
   datei: /bilder/artomyces_pyxidatus_01_dg.jpg
 literatur:
   - text: "Hermann Jahn: Pilze die an Holz wachsen (1979)"
-  - text: "Dieter Gewalt: Der Tintling (Heft 66, 2010, Seite 24): Grillplatz mit
-      Pilzen"
   - url: https://www.dgfm-ev.de/pilz-des-jahres/2015-becherkoralle
     text: "Die Becherkoralle war 2015 Pilz des Jahres. Es lohnt sich, die aus diesem
       Anlass von der DGfM publizierte Darstellung aufzurufen. Link:
       https://www.dgfm-ev.de/pilz-des-jahres/2015-becherkoralle"
+  - url: https://wkpilz.de/#wk-01304
 published: true
 ---
 22.08.2010. Der Besuch auf dem Waldfreizeitgelände bei Jügesheim hatte bereits gut angefangen. Unbeachtet von den Grillplatzbesuchern wuchsen Steinpilze, Pfifferlinge und andere bemerkenswerte Arten auf dem lichten Areal. Höhepunkt des Tages war dann ein Fund, bei dem ich vor Freude fast ein Rad geschlagen hätte. Obwohl ich diesen Pilz noch nie gesehen und seinen Namen nicht parat hatte, wusste ich ihn sofort zuzuordnen. Zu Hause brauchte ich nur in *Hermann Jahns „Pilze die an Holz wachsen“* zu blättern, um ihn benennen zu können. Becherkoralle war sein Name, damals noch als *Clavicorona pyxidata* geführt und vom Autor in Schweden gefunden. Hier auf dem Freizeitgelände hatte er einen der morschen Baumstämme, die als Weg- und Parkplatzbegrenzungen auf dem Boden liegen, mit nicht weniger als 14 großen eindrucksvollen Fruchtkörpern besiedelt. Hermann Jahn beschrieb die Becherkoralle wie folgt: 
