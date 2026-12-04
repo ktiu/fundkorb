@@ -23,6 +23,11 @@ Dieser Pilz bildet voll [resupinate](resupinat "Glossar"), völlig glatte und se
 
 Der Gemeine Rindensprenger ist sehr häufig und vor allem an Eiche zu finden. Ein ähnliches Aussehen kann der *[Eichenzystidenrindenpilz Peniophora quercina](/pilze/peniophora-quercina-eichen-zystidenrindenpilz)* haben, der jedoch <ins>auf</ins> der Rinde wächst und dadurch leicht zu unterscheiden ist. Schwieriger ist es, den Gemeinen von anderen Rindensprengerarten zu trennen. Dabei spielt das Substrat eine hilfreiche, aber nicht unbedingt sichere Rolle. Für eine zuverlässige Bestimmung sind Mikromerkmale maßgebend, wobei gerade bei den drei in Mitteleuropa häufigeren Arten die Sporenmaße nahe beieinander liegen und daher nicht leicht abzugrenzen sind:
 
+{% include abbildung_start.html stil="standard" %}
+{% include bild.html datei="/bilder/vuilleminia_comedens_03_vs.png" %}
+{% include abbildung_ende.html legende="Sporen - - Basidien - - Hyphen mit Schnallen (Mikrofotos von Vitus Schäfftlein)" %}
+
+Sporenmaße:  
 Vuilleminia comedens Gemeiner Rindensprenger 20 - 22 x 6 - 6,5 µm\
 Vuilleminia alni Erlen-Rindensprenger 18 - 19 x 5 - 5,5 µm\
 Vuilleminia coryli Hasel-Rindensprenger	17 - 20 x 5 - 6 µm 
