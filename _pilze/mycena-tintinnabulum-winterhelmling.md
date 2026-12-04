@@ -12,7 +12,12 @@ hauptbild:
   anzeige: true
   datei: /bilder/mycena_tintinnabulum_01_dg.jpg
 literatur:
-  - url: http://tintling.com/pilzbuch/arten/m/Mycena_tintinnabulum.html
+  - url: ""
+    text: "German J. Krieglsteiner (Hrsg.): Die Großpilze Baden-Württembergs, Band
+      3, Seite 451 - 452"
+  - url: ""
+    text: "Ewald Gerhardt: Der große BLV-Pilzführer für unterwegs, Seite 200"
+  - url: https://wkpilz.de/#wk-01341
 ---
 Die einzelnen Hütchen erreichen Größen von etwa 2 cm, sind grau bis graubraun gefärbt, kegelig bis glockig geformt und am Rand gerieft. Die steifen Stiele werden meist nicht länger als 5 cm, sind für einen Helmling also relativ kurz. In Zweifelsfällen können Geruch und Geschmack weiterhelfen. Der Geruch erinnert an rohe Schnittbohnen, der Geschmack wird als herb zusammenziehend beschrieben.
 
