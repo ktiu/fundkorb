@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/thelephora_terrestris_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+05.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Erdwarzenpilz *Thelephora terrestris*. Der deutsche Name erweckt wegen der „Warzen“ nicht gerade positive Assoziationen, aber bei genauerem Hinschauen ist er für mich ein attraktiver Pilz. Man findet ihn vor allem in der Umgebung von Nadelbäumen, wo er Jungpflanzen umwachsen und durch Ersticken zum Absterben bringen kann. Andererseits ist er als [Mykorrhizapilz](<Mykorrhiza "Glossar">) durchaus ein Freund der Bäume und hilft sogar den Baumschulen bei der Aufzucht ihrer Schützlinge. (Dieter Gewalt) [Mehr lesen >](/pilze/thelephora-terrestris-erdwarzenpilz)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/mycena_galericulata_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 29.11.2026: Den wuderschönen Rosenroten Schmierling (siehe 28.11.) würde es ohne den Kuhröhrling *Suillus bovinus*, unseren aktuellen [Fundkorbpilz](AA "Glossar-"), nicht geben. Er ist dessen erzwungener Partner, was so viel bedeutet, dass der hübsche Schmierling ein Parasit ist. Beide sind ziemlich unverwechselbar, und wenn sie gemeinsam erscheinen wie auf unserem Foto, sind alle denkbaren Zweifel beseitigt. (Dieter Gewalt) [Mehr lesen >](/pilze/suillus-bovinus-kuhröhrling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/gomphidius_roseus_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-28.11.2026: Am Anglerteich Waldacker (Landkreis Offenbach) ist unser aktueller [Fundkorbpilz](AA "Glossar-"), der Rosenrote Schmierling *Gomphidius roseus*, seit Jahrezehnten zuverlässig zu finden. Der hübsche kleine Pilz erfreut durch seine rosenrote Hutfarbe und seine attraktive Gestalt nicht nur das Auge, er ist auch essbar und schmackhaft. Dem Genuss in der Küche haben Natürschützer allerdings einen Riegel vorgeschoben. In Roten Listen ist er in Stufe 3 (im Bestand gefährdet) ausgewiesen. (Dieter Gewalt) [Mehr lesen >](/pilze/gomphidius-roseus-rosenroter-schmierling)
 
 <div style="clear:  both"></div>
 
