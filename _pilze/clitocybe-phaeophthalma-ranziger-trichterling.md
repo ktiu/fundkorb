@@ -20,7 +20,7 @@ literatur:
   - text: "Rudolf Winkler / Gaby Keller: Pilze Mitteleuropas, Seite 264 (5.5.26)"
   - url: https://de.wikipedia.org/wiki/Ranziger_Trichterling
 ---
-{% include abbildung_start.html stil="standard" %}
+{% include abbildung_start.html stil="mittel" %}
 {% include bild.html datei="/bilder/clitocybe_phaeophthalma_01_md.png" nocrop=true %}
 {% include bild.html datei="/bilder/clitocybe_phaeophthalma_02_md.png" nocrop=true %}
 {% include abbildung_ende.html legende="2 Fotos von Matthias Dondl" %}
