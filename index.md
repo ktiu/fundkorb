@@ -27,6 +27,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/mycena_cinerella_03_jr.jpg" %}
+{% include abbildung_ende.html %}
+
+06.12.2026: Auch in der kühlen Jahreszeit sind Pilze zu finden, die das Auge erfreuen. Einer der attraktivsten kleinen Blätterpilzchen ist trotz seiner grauen Farbe der Aschgraue Helmling *Mycena cinerella* und darum unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"). In der Rhein-Main-Ebene im Raum Frankfurt ist er recht häufig in der Laub- und Nadelstreu anzutreffen. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-cinerella-aschgrauer-helmling) <div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/thelephora_terrestris_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +77,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 30.11.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Schwarzfaserige Ritterling *Tricholoma portentosu*m. Er ist zweifellos der geschmacklich beste aller Ritterlinge, aber leider ausgeprochen selten und daher als gefährdete Art zu schonen. In der Rhein-Main-Ebene hat er seit vielen Jahren einen zuverlässigen Stammplatz, den wir nicht verraten wollen, um seinen Bestand zu schützen. Es handelt sich um einen Standort unter Kiefern. (Dieter Gewalt) [Mehr lesen >](/pilze/tricholoma-portentosum-schwarzfaseriger-ritterling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/gomphidius_roseus_03_eh.jpeg" %}
-{% include abbildung_ende.html %}
-
-29.11.2026: Den wuderschönen Rosenroten Schmierling (siehe 28.11.) würde es ohne den Kuhröhrling *Suillus bovinus*, unseren aktuellen [Fundkorbpilz](AA "Glossar-"), nicht geben. Er ist dessen erzwungener Partner, was so viel bedeutet, dass der hübsche Schmierling ein Parasit ist. Beide sind ziemlich unverwechselbar, und wenn sie gemeinsam erscheinen wie auf unserem Foto, sind alle denkbaren Zweifel beseitigt. (Dieter Gewalt) [Mehr lesen >](/pilze/suillus-bovinus-kuhröhrling)
 
 <div style="clear:  both"></div>
 
