@@ -1,7 +1,7 @@
 ---
 beschreibung:
   wissenschaftlich: Cyphella ferruginea
-  deutsch: Tannen-Fingerhut
+  deutsch: Rostbrauner Fingerhut
   referenz: P. Crouan & H. Crouan 1867
   erlaeuterung: ferruginea = rostfarben
   familie: Cyphellaceae (Fingerhutverwandte)
@@ -24,4 +24,4 @@ Dieses winzige unscheinbare Pilzchen gehört zu den [Basidiomyzeten](Basidiomyze
 Mikromerkmale:\
 Basidien überwiegend viersporig, bis zu 150 µm lang, mit bis zu 30 µm langen verbogenen Sterigmen. Sporen subglobos, 9,5 - 15 x 10 – 13,5 μm.
 
-Zu finden ist *Cyphella ferruginea* auf der Rinde lebender Laubbäume, vor allem von Eichen und Weiden. Berichtet wird auch von Funden an Hasel, Apfel, Esche und Feldahorn. Erscheinungszeit ist Spätherbst und früher Winter. In der deutschsprachigen Literatur wird man schwerlich Informationen zu dieser *Cyphella*-Art finden, und das aus gutem Grund: bislang ist der Fingerhutpilz hierzulande noch nicht nachgewiesen, wohl aber vereinzelt in den Niederlanden, Dänemark, Frankreich, Österreich, Spanien und Portugal. Die Erstbeschreibung 1867 stammt aus der Bretagne. Die mit Abstand meisten Nachweise stammen aus Großbritannien, insbesondere aus dem Südwesten Englands. Es liegt auf der Hand, dass der Tannen-Fingerhut auch bei uns vorkommt. Wäre das nicht ein Anreiz für alle Hobbymykologen, ihn auch hier gezielt zu suchen und vielleicht einen Erstfund für Deutschland zu melden?
+Zu finden ist *Cyphella ferruginea* auf der Rinde lebender Laubbäume, vor allem von Eichen und Weiden. Berichtet wird auch von Funden an Hasel, Apfel, Esche und Feldahorn. Erscheinungszeit ist Spätherbst und früher Winter. In der deutschsprachigen Literatur wird man schwerlich Informationen zu dieser *Cyphella*-Art finden, und das aus gutem Grund: bislang ist der Fingerhutpilz hierzulande noch nicht nachgewiesen, wohl aber vereinzelt in den Niederlanden, Dänemark, Frankreich, Österreich, Spanien und Portugal. Die Erstbeschreibung 1867 stammt aus der Bretagne. Die mit Abstand meisten Nachweise stammen aus Großbritannien, insbesondere aus dem Südwesten Englands. Es liegt auf der Hand, dass der Rostbraune Fingerhut auch bei uns vorkommt. Wäre das nicht ein Anreiz für alle Hobbymykologen, ihn auch hier gezielt zu suchen und vielleicht einen Erstfund für Deutschland zu melden?
