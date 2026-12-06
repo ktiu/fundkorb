@@ -17,12 +17,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/lentinula_edodes_01_rmd.jpeg" nocrop=true %}
 {% include bild.html datei="/bilder/clitocybe_candicans_01_md.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/tympanis_alnea_02_cw.jpg" nocrop=true %}
-{% include bild.html datei="/bilder/cheimonophyllum_candidissimum_01_cw.png" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Clitocybe candidans](/pilze/clitocybe-candicans-wachsstieliger-trichterling) - - - - - - - - - -[Tympanis alnea](/pilze/tympanis-alnea-erlen-büschelbecherling) - - - - - - - - - - [Cheimonophyllum candissimum](/pilze/cheimonophyllum-candidissimum-weißer-kreideseitling)
+[Lentinula edodes](/pilze/lentinula-edodes-shiitake) - - - - - - - - - - - - [Clitocybe candidans](/pilze/clitocybe-candicans-wachsstieliger-trichterling) - - - - - - - - - - - - [Tympanis alnea](/pilze/tympanis-alnea-erlen-büschelbecherling)
 
 **Aktueller Fundkorbpilz:**
 
