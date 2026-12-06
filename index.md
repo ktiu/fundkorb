@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/byssonectria_terrestris_01_nk.jpg" %}
+{% include abbildung_ende.html %}
+
+07.12.2026: Unseren heutigen aktuellen [Fundkorbpilz](AA "Glossar-"), das Spindelsporige Aggregatbecherchen *Byssonectria terrestris*, haben wir vor kurzem in einem Mischwald bei Dietzenbach in der feuchten Laubstreu gefunden. Die Schönheit dieser gesellig wachsenden Winzlinge ist nur mit einer gut vergrößernden Lupe zu erkennen und die Bestimmung nicht ganz einfach. (Dieter Gewalt) [Mehr lesen >](/pilze/byssonectria-terrestris-spindelsporiges-aggregatbecherchen)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/mycena_cinerella_03_jr.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 01.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") verdankt seinen Namen der Hutform: Der gelb- bis kastanienbraune Hut der Bischofsmütze *Gyromitra infula* ist meist in zwei bis vier Zipfel gefaltet und sitzt auf einem blasseren, gefurchten Stiel. Sie ist ein typischer Spätherbstpilz, der bis in den Dezember hinein gefunden werden kann. Ich war erfreut, gleich mehrere 20 cm große Exemplare in dem „durchforsteten“ Fichtenwald zu finden. Da sie recht selten ist, gilt: Nur ansehen, nicht ernten! (Ulrike Wegner) [Mehr lesen >](/pilze/gyromitra-infula-bischofsmütze)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/tricholoma_portentosum_05_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-30.11.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Schwarzfaserige Ritterling *Tricholoma portentosu*m. Er ist zweifellos der geschmacklich beste aller Ritterlinge, aber leider ausgeprochen selten und daher als gefährdete Art zu schonen. In der Rhein-Main-Ebene hat er seit vielen Jahren einen zuverlässigen Stammplatz, den wir nicht verraten wollen, um seinen Bestand zu schützen. Es handelt sich um einen Standort unter Kiefern. (Dieter Gewalt) [Mehr lesen >](/pilze/tricholoma-portentosum-schwarzfaseriger-ritterling)
 
 <div style="clear:  both"></div>
 
