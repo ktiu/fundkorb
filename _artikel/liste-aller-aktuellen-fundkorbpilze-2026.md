@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-06.12.2026: [Mycena cinerella - Aschgrauer Helmling](/pilze/mycena-cinerella-aschgrauer-helmling)  
+07.12.2026: [Byssonectria terrestris - Spindelsporiges Aggregatbecherchen](/pilze/byssonectria-terrestris-spindelsporiges-aggregatbecherchen)  
+06.12.2026: [Mycena cinerella - Aschgrauer Helmling](/pilze/mycena-cinerella-aschgrauer-helmling)\
 05.12.2026: [Thelephora terrestris - Erdwarzenpilz](/pilze/thelephora-terrestris-erdwarzenpilz)\
 04.12.2026: [Mycena galericulata - Rosablättriger Helmling](/pilze/mycena-galericulata-rosablättriger-helmling)\
 03.12.2026: [Lepista sordida - Schmutziger Rötelritterling](/pilze/lepista-sordida-schmutziger-rötelritterling)\
