@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/russula_pseudointegra_02_ar.jpg" %}
+{% include abbildung_ende.html %}
+
+08.12.2026: Einen gewissen Mikroskopieraufwand hat unser heutiger aktueller [Fundkorbpilz](AA "Glossar-") schon noch erfordert, aber der unangenehm bittere aber nicht scharfe Geschmack war bereits richtungsweisend, um den Ockerblättrigen Zinnobertäubling *Russula pseudointegra* zu bestimmen. Er wuchs bei Eichen in unserer Dietzenbacher Parkanlage, in der ein für die Art obligatorischer Kalkgehalt im Boden durch frühere Bautätigkeit gegeben ist. (Dieter Gewalt) [Mehr lesen >](/pilze/russula-pseudointegra-ockerblättriger-zinnobertäubling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/byssonectria_terrestris_01_nk.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 02.12.2026: Es gibt eine ganze Anzahl nitrös oder ähnlich riechender Helmlinge und einer davon ist heute aktueller [Fundkorbpilz](AA "Glossar-"). Es ist der Büschelige Nitrathelmling *Mycena stipata*, der in vielhütigen Büscheln an totem Nadelholz erscheint und in entsprechenden Wäldern ziemlich häufig ist. Wenn die Hutfarbe in etwa mit der unserer abgebildeten Gruppe übereinstimmt, ist zumindest die Wahrscheinlichkeit einer korrekten Bestimmung hoch. Um ganz sicher zu gehen muss mikroskopiert werden. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-stipata-büscheliger-nitrathelmling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/gyromitra_infula_04_ii.jpg" %}
-{% include abbildung_ende.html %}
-
-01.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") verdankt seinen Namen der Hutform: Der gelb- bis kastanienbraune Hut der Bischofsmütze *Gyromitra infula* ist meist in zwei bis vier Zipfel gefaltet und sitzt auf einem blasseren, gefurchten Stiel. Sie ist ein typischer Spätherbstpilz, der bis in den Dezember hinein gefunden werden kann. Ich war erfreut, gleich mehrere 20 cm große Exemplare in dem „durchforsteten“ Fichtenwald zu finden. Da sie recht selten ist, gilt: Nur ansehen, nicht ernten! (Ulrike Wegner) [Mehr lesen >](/pilze/gyromitra-infula-bischofsmütze)
 
 <div style="clear:  both"></div>
 
