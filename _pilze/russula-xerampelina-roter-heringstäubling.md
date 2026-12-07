@@ -36,7 +36,7 @@ Geruch und Geschmack spielen bei der Täublingsbestimmung eine hervorragende Rol
 {% include abbildung_ende.html legende="Mehrere Fruchtkörper bei Fichten auf saurem Boden (Foto: Alexander Reichert)" %}
 
 **Makroskopische Merkmale:**\
-Der Hut ist zu 12 cm breit, intensiv karminrot (auch weinrot, purpurrot, blutrot) gefärbt und besitzt ein fast schwarzrotes Zentrum. Der Hutrand ist glatt oder schwach gerieft, die Huthaut bei feuchtem Wetter klebrig bis schleimig und etwa bis zur Hälfte des Radius abziehbar.\
+Der Hut ist bis zu 12 cm breit, intensiv karminrot (auch weinrot, purpurrot, blutrot) gefärbt und besitzt ein fast schwarzrotes Zentrum. Der Hutrand ist glatt oder schwach gerieft, die Huthaut bei feuchtem Wetter klebrig bis schleimig und etwa bis zur Hälfte des Radius abziehbar.\
 Die Lamellen sind anfangs cremefarben und werden bei reifen Fruchtkörpern ockerlich bis gelblich. Sie sind nicht untermischt und nur wenig gegabelt, die Schneiden oft rötlich überhaucht.\
 Der Stiel ist weiß oder rot geflammt, manchmal sogar komplett rot gefärbt.\
 Das Fleisch ist im Schnitt weiß, bräunt jedoch an der Luft, wie das auch bei den anderen Heringstäublingsarten der Fall ist.\
