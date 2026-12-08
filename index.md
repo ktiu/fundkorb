@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/typhula_filiformis-01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+09.12.2026: Fast immer werden sie übersehen, diese zierlichen Binsenkeulchen (*Typhula filiformis*). Oder für Gräser gehalten. Selbst wenn unser aktueller [Fundkorbpilz](AA "Glossar-") so massenhaft in der Laubschicht erscheint wie auf dem beigefügten Foto und bis zu 8 cm hoch wird. Solche herdenartigen Vorkommen sind sogar eher die Regel als die Ausnahme. (Dieter Gewalt) [Mehr lesen >](/pilze/typhula-filiformis-binsenkeule)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/russula_pseudointegra_02_ar.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 03.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Schmutzige Rötelritterling *Lepista sordida*, der sich zur Zeit trotz frostiger Nächte in der Grünanlage an der Dietzenbacher Rodgaustraße wohlzufühlen scheint. „Schmutzig“ bezieht sich auf die Farbe, die nicht so schön violett ist wie beim [Violetten Rötelritterling](/pilze/lepista-nuda-violetter-rötelritterling). Auch im Speisewert kann er mit diesem nicht mithalten. (Dieter Gewalt) [Mehr lesen >](/pilze/lepista-sordida-schmutziger-rötelritterling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/mycena_stipata_-01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-02.12.2026: Es gibt eine ganze Anzahl nitrös oder ähnlich riechender Helmlinge und einer davon ist heute aktueller [Fundkorbpilz](AA "Glossar-"). Es ist der Büschelige Nitrathelmling *Mycena stipata*, der in vielhütigen Büscheln an totem Nadelholz erscheint und in entsprechenden Wäldern ziemlich häufig ist. Wenn die Hutfarbe in etwa mit der unserer abgebildeten Gruppe übereinstimmt, ist zumindest die Wahrscheinlichkeit einer korrekten Bestimmung hoch. Um ganz sicher zu gehen muss mikroskopiert werden. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-stipata-büscheliger-nitrathelmling)
 
 <div style="clear:  both"></div>
 
