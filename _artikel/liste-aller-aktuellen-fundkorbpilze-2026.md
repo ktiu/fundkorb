@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-08.12.2026: [Russula pseudointegra - Ockerblättriger Zinnobertäubling](/pilze/russula-pseudointegra-ockerblättriger-zinnobertäubling)  
+09.12.2026: [Typhula filiformis - Binsenkeule](/pilze/typhula-filiformis-binsenkeule)  
+08.12.2026: [Russula pseudointegra - Ockerblättriger Zinnobertäubling](/pilze/russula-pseudointegra-ockerblättriger-zinnobertäubling)\
 07.12.2026: [Byssonectria terrestris - Spindelsporiges Aggregatbecherchen](/pilze/byssonectria-terrestris-spindelsporiges-aggregatbecherchen)\
 06.12.2026: [Mycena cinerella - Aschgrauer Helmling](/pilze/mycena-cinerella-aschgrauer-helmling)\
 05.12.2026: [Thelephora terrestris - Erdwarzenpilz](/pilze/thelephora-terrestris-erdwarzenpilz)\
