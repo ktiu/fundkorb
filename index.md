@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/tapinella_panuoides_01_dg.jpeg" %}
+{% include abbildung_ende.html %}
+
+10.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") gehört zu den Kremplingen, die [saprobiontisch](saprobiontisch "Glossar") an Holz wachsen und für die deshalb eine eigene Gattung geschaffen worden ist: die Holzkremplinge. Zu ihnen gehören gerade mal zwei Arten, von denen der Muschelkrempling *Tapinella panuoides* die weitaus seltenere ist und sich aufgrund ihrer muschelförmigen Hüte und nahezu fehlenden Stiele deutlich vom häufigen Samtfußkrempling unterscheidet. Nach der Umgruppierung sollte er jetzt Muschelholzkrempling heißen. (Dieter Gewalt) [Mehr lesen >](/pilze/tapinella-panuoides-muschelkrempling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/typhula_filiformis-01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 04.12.2026: Das Holz, an dem manche Pilze wachsen, ist nicht immer auf den ersten Blick zu erkennen. Es können morsche oder faulende Teile sein, die im Boden verborgen sind. So auch bei unserem aktuellen [Fundkorbpilz](AA "Glossar-"), dem Rosablättrigen Helmling *Mycena galericulata*. Es handelt sich um seine sehr häufige Art, die auch immer wieder in unserer Dietzenbacher Parkanlage erscheint. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-galericulata-rosablättriger-helmling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/lepista_sordida_04_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-03.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Schmutzige Rötelritterling *Lepista sordida*, der sich zur Zeit trotz frostiger Nächte in der Grünanlage an der Dietzenbacher Rodgaustraße wohlzufühlen scheint. „Schmutzig“ bezieht sich auf die Farbe, die nicht so schön violett ist wie beim [Violetten Rötelritterling](/pilze/lepista-nuda-violetter-rötelritterling). Auch im Speisewert kann er mit diesem nicht mithalten. (Dieter Gewalt) [Mehr lesen >](/pilze/lepista-sordida-schmutziger-rötelritterling)
 
 <div style="clear:  both"></div>
 
