@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-10.12.2026: [Tapinella panuoides - Muschelkrempling](/pilze/tapinella-panuoides-muschelkrempling)  
+11.12.2026: [Lophodermium gramineum - Gras-Spaltlippe](/pilze/lophodermium-gramineum-gras-spaltlippe)  
+10.12.2026: [Tapinella panuoides - Muschelkrempling](/pilze/tapinella-panuoides-muschelkrempling)\
 09.12.2026: [Typhula filiformis - Binsenkeule](/pilze/typhula-filiformis-binsenkeule)\
 08.12.2026: [Russula pseudointegra - Ockerblättriger Zinnobertäubling](/pilze/russula-pseudointegra-ockerblättriger-zinnobertäubling)\
 07.12.2026: [Byssonectria terrestris - Spindelsporiges Aggregatbecherchen](/pilze/byssonectria-terrestris-spindelsporiges-aggregatbecherchen)\
