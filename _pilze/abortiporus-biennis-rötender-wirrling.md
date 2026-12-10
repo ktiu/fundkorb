@@ -15,8 +15,7 @@ hauptbild:
 literatur:
   - text: "Werner Pohl: Aphyllopower (Pilz Nr. 10)"
     url: http://aphyllopower.blogspot.com/2006/08/
-  - text: Mehr zu diesem Pilz im Tintling-Pilzbuch
-    url: http://tintling.com/pilzbuch/arten/a/Abortiporus_biennis.html
+  - {}
 published: true
 ---
 Eine seiner markanten Eigenschaften ist seine Variabilität. Der Rötende Wirrling kann höchst unterschiedliche Wuchsformen annehmen und ist doch leicht zu erkennen, da es nur wenige Pilzarten mit einem [daedaloiden](daedaloid "Glossar") [Hymenium](Hymenium "Glossar") gibt. Wie ein solches gestaltet ist, zeigt die nachfolgende Abbildung. Es ähnelt dem eines [Eichenwirrlings](/pilze/daedalea-quercina-eichenwirrling), ist aber sehr viel feiner ausgebildet. Bei frischen Fruchtkörpern rötet es auf Druck oder Reiben. Eine Besonderheit ist die Bildung von ungeschlechtlichen [Chlamydosporen](Chlamydosporen "Glossar") in fast allen Teilen des Fruchtkörpers. 
