@@ -30,7 +30,7 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include bild.html datei="/bilder/lophodermium_gramineum_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
-11.12.2026: Wenn übliche Pilze Mangelware sind müssen auch auch mal winzige Arten, die für die sich kaum jemand interessiert, als aktueller [Fundkorbpilz](AA "Glossar-") vorgestellt werden. Ein solches Beispiel ist die Gras-Spaltlippe *Lophodermium gramineum*, die man an vertrockneten Grashalmen finden kann und am besten mit einer gut vergrößernden Lupe betrachtet. (Dieter Gewalt) [Mehr lesen >](/pilze/lophodermium-gramineum-gras-spaltlippe)
+11.12.2026: Wenn übliche Pilze Mangelware sind müssen auch auch mal winzige Arten, für die sich kaum jemand interessiert, als aktueller [Fundkorbpilz](AA "Glossar-") vorgestellt werden. Ein solches Beispiel ist die Gras-Spaltlippe *Lophodermium gramineum*, die man an vertrockneten Grashalmen finden kann und am besten mit einer gut vergrößernden Lupe betrachtet. (Dieter Gewalt) [Mehr lesen >](/pilze/lophodermium-gramineum-gras-spaltlippe)
 
 <div style="clear:  both"></div>
 
