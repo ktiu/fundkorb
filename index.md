@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/lophodermium_gramineum_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+11.12.2026: Wenn übliche Pilze Mangelware sind müssen auch auch mal winzige Arten, die für die sich kaum jemand interessiert, als aktueller [Fundkorbpilz](AA "Glossar-") vorgestellt werden. Ein solches Beispiel ist die Gras-Spaltlippe *Lophodermium gramineum*, die man an vertrockneten Grashalmen finden kann und am besten mit einer gut vergrößernden Lupe betrachtet. (Dieter Gewalt) [Mehr lesen >](/pilze/lophodermium-gramineum-gras-spaltlippe)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/tapinella_panuoides_01_dg.jpeg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 05.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Erdwarzenpilz *Thelephora terrestris*. Der deutsche Name erweckt wegen der „Warzen“ nicht gerade positive Assoziationen, aber bei genauerem Hinschauen ist er für mich ein attraktiver Pilz. Man findet ihn vor allem in der Umgebung von Nadelbäumen, wo er Jungpflanzen umwachsen und durch Ersticken zum Absterben bringen kann. Andererseits ist er als [Mykorrhizapilz](<Mykorrhiza "Glossar">) durchaus ein Freund der Bäume und hilft sogar den Baumschulen bei der Aufzucht ihrer Schützlinge. (Dieter Gewalt) [Mehr lesen >](/pilze/thelephora-terrestris-erdwarzenpilz)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/mycena_galericulata_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-04.12.2026: Das Holz, an dem manche Pilze wachsen, ist nicht immer auf den ersten Blick zu erkennen. Es können morsche oder faulende Teile sein, die im Boden verborgen sind. So auch bei unserem aktuellen [Fundkorbpilz](AA "Glossar-"), dem Rosablättrigen Helmling *Mycena galericulata*. Es handelt sich um seine sehr häufige Art, die auch immer wieder in unserer Dietzenbacher Parkanlage erscheint. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-galericulata-rosablättriger-helmling)
 
 <div style="clear:  both"></div>
 
