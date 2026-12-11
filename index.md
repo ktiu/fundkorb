@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/mycena_adscendens_01_nk.jpg" %}
+{% include abbildung_ende.html %}
+
+12.12.2026: Eine Gruppe winziger weißer und bezaubernd schöner Helmlinge mit Basalscheibchen auf der Rinde einer Weide weckte reges Interesse bei einigen Freunden. Für mich war es ein alter Bekannter, den ich auf Anhieb benennen konnte. Es handelte sich um den Körnigen Rindenhelmling *Mycena adscendens* (auch Zarter Helmling genannt), unseren aktuellen [Fundkorbpilz](AA "Glossar-"). Er ist seit Jahren regelmäßiger Gast in unserer Dietzenbacher Parkanlage. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-adscendens-zarter-helmling-körniger-rindenhelmling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/lophodermium_gramineum_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 06.12.2026: Auch in der kühlen Jahreszeit sind Pilze zu finden, die das Auge erfreuen. Einer der attraktivsten kleinen Blätterpilzchen ist trotz seiner grauen Farbe der Aschgraue Helmling *Mycena cinerella* und darum unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"). In der Rhein-Main-Ebene im Raum Frankfurt ist er recht häufig in der Laub- und Nadelstreu anzutreffen. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-cinerella-aschgrauer-helmling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/thelephora_terrestris_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-05.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Erdwarzenpilz *Thelephora terrestris*. Der deutsche Name erweckt wegen der „Warzen“ nicht gerade positive Assoziationen, aber bei genauerem Hinschauen ist er für mich ein attraktiver Pilz. Man findet ihn vor allem in der Umgebung von Nadelbäumen, wo er Jungpflanzen umwachsen und durch Ersticken zum Absterben bringen kann. Andererseits ist er als [Mykorrhizapilz](<Mykorrhiza "Glossar">) durchaus ein Freund der Bäume und hilft sogar den Baumschulen bei der Aufzucht ihrer Schützlinge. (Dieter Gewalt) [Mehr lesen >](/pilze/thelephora-terrestris-erdwarzenpilz)
 
 <div style="clear:  both"></div>
 
