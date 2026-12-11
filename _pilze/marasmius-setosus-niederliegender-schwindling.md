@@ -38,3 +38,5 @@ Die 4-sporigen zylindrisch-keuligen Basidien sind 23 - 33 µm lang und 8 - 9 µm
 [Efeublatt-Schwindling *Marasmius epiphylloides*](/pilze/marasmius-epiphylloides-efeublatt-schwindling) auf Efeublättern, nur wenige rudimentäre Lamellen\
 [Aderblättriger Schwindling *Marasmius epiphyllus*](/pilze/marasmius-epiphyllus-aderblättriger-schwindling) an Rubus-Blättern und -Stielen (Brom- oder Himbeeren)\
 Stechpalmen-Schwindling *Marasmius hudsonii* an Ilex
+
+Mehr über die Familie der Schwindlingsartigen (*Marasmiaceae*) [erfahren Sie hier >](/verwandt/schwindlinge)
