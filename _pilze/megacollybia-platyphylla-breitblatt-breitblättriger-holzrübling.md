@@ -14,6 +14,7 @@ hauptbild:
   datei: /bilder/megacollybia_platyphylla_02_dg.jpg
 literatur:
   - url: http://tintling.com/pilzbuch/arten/m/Megacollybia_platyphylla.html
+  - url: https://de.wikipedia.org/wiki/Breitbl%C3%A4ttriger_R%C3%BCbling
 ---
 Der Breitblättrige Holzrübling ist ein häufiger Pilz, der meist solo oder zu wenigen auf dem Waldboden erscheint und stets durch weiße Myzelstränge mit im Substrat verborgenem Holz verbunden ist. Gelegentlich wächst er auch an überirdischem stark vermorschtem Holz. Man kann ihn als Pilz ohne besondere Merkmale bezeichnen. Eine griffige und einprägsame Beschreibung, die sich auf seine extrem dünnfleischigen Hüte bezieht, lautet: „ein Pilz wie Haut und Knochen“. Tatsächlich sind seine im Verhältnis zur Länge recht breiten Lamellen nahezu unmittelbar an der Huthaut angeheftet, nur über dem Stielansatz ist etwas Hutfleisch zu erkennen.
 
