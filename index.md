@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/lentinula_edodes_03_wi.jpg" %}
+{% include abbildung_ende.html %}
+
+13.12.2026: Wenn es in freier Natur kaum bemerkenswerte Pilze gibt, wird man in Supermärkten, Feinkostgeschäften oder Zuchtbetrieben fündig. Besondere Beachtung verdient hier unser aktueller [Fundkorbpilz](AA "Glossar-"), der in Ostasien heimische Shiitake *Lentinula edodes*.  Da er wichtige Vitamine, Proteine und Mineralstoffe enthält, die das Immunsystem stärken, gilt er als wertvoller Vitalpilz. (Dieter Gewalt) [Mehr lesen >](/pilze/lentinula-edodes-shiitake)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/mycena_adscendens_01_nk.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 07.12.2026: Unseren heutigen aktuellen [Fundkorbpilz](AA "Glossar-"), das Spindelsporige Aggregatbecherchen *Byssonectria terrestris*, haben wir vor kurzem in einem Mischwald bei Dietzenbach in der feuchten Laubstreu gefunden. Die Schönheit dieser gesellig wachsenden Winzlinge ist nur mit einer gut vergrößernden Lupe zu erkennen und die Bestimmung nicht ganz einfach. (Dieter Gewalt) [Mehr lesen >](/pilze/byssonectria-terrestris-spindelsporiges-aggregatbecherchen)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/mycena_cinerella_03_jr.jpg" %}
-{% include abbildung_ende.html %}
-
-06.12.2026: Auch in der kühlen Jahreszeit sind Pilze zu finden, die das Auge erfreuen. Einer der attraktivsten kleinen Blätterpilzchen ist trotz seiner grauen Farbe der Aschgraue Helmling *Mycena cinerella* und darum unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"). In der Rhein-Main-Ebene im Raum Frankfurt ist er recht häufig in der Laub- und Nadelstreu anzutreffen. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-cinerella-aschgrauer-helmling)
 
 <div style="clear:  both"></div>
 
