@@ -17,12 +17,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
-{% include bild.html datei="/bilder/cyphella_ferruginea_01_wi.jpg" %}
+{% include bild.html datei="/bilder/psathyrella_bipellis_02_wi.jpg" nocrop=true %}
+{% include bild.html datei="/bilder/cyphella_ferruginea_01_wi.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/clitocybe_phaeophthalma_01_md.png" nocrop=true %}
-{% include bild.html datei="/bilder/lentinula_edodes_01_rmd.jpeg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Cyphella ferruginea](/pilze/cyphella-ferruginea-tannen-fingerhut) - - - - - - - - - - - [Clitocybe phaeophthalma](/pilze/clitocybe-phaeophthalma-ranziger-trichterling) - - - - - - - - - - - [Lentinula edodes](/pilze/lentinula-edodes-shiitake)
+[Psathyrella bipellis](/pilze/psathyrella-bipellis-purpurner-mürbling) - - - - - - - - - - - - [Cyphella ferruginea](/pilze/cyphella-ferruginea-tannen-fingerhut) - - - - - - - - - - - [Clitocybe phaeophthalma](/pilze/clitocybe-phaeophthalma-ranziger-trichterling)
 
 **Aktueller Fundkorbpilz:**
 
