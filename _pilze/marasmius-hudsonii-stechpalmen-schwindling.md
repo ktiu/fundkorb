@@ -20,7 +20,7 @@ literatur:
 {% include bild.html datei="/bilder/marasmius_husonii_01_xx.png" %}
 {% include abbildung_ende.html legende="Foto: Carlos Tovar" %}
 
-Dieses hübsche winzige Pilzchen fällt durch zwei in der [Mykologie](Mykologie "Glossar") nicht gerade alltägliche Eigenschaften auf: zum einen ist es eine auf den ersten Blick leicht erkennbare Art, auch wenn man dazu eine gut vergrößernde Lupe verwenden sollte. Zum anderen weiß man, wie man eine gezielte Suche angehen sollte: Das Substrat, auf dem man sie finden kann, ist zweifelsfrei festgelegt. Stechpalmenblätter sind selbst dann, wenn sie verrottend unter einem Strauch liegen, an ihren dornenartigen Spitzen zu identifizieren. Substrat und die feinen schwarzen Härchen sind eindeutige Alleinstellungsmerkmale.
+Dieses hübsche winzige Pilzchen fällt durch zwei in der [Mykologie](Mykologie "Glossar") nicht gerade alltägliche Eigenschaften auf: zum einen ist es eine auf den ersten Blick leicht erkennbare Art, auch wenn man dazu eine gut vergrößernde Lupe verwenden sollte. Zum anderen weiß man, wie man eine gezielte Suche angehen sollte: Das Substrat, auf dem man sie finden kann, ist zweifelsfrei festgelegt. Stechpalmenblätter sind selbst dann, wenn sie verrottend unter einem Strauch liegen, an ihren dornenartigen Spitzen zu identifizieren. Substrat und die feinen schwarzen Härchen sind eindeutige Alleinstellungsmerkmale für unseren Pilz.
 
 Hier die wörtlich übersetzte Beschreibung von *Carlos Tovar*: 
 
