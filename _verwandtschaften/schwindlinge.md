@@ -75,10 +75,9 @@ Mit ausführlichen Porträts im Fundkorb enthaltene Pilzarten, die den Namen „
 [Marasmius curreyi = Grasschwindling](/pilze/marasmius-curreyi-grasschwindling)\
 [Marasmius epiphylloides = Efeublatt-Schwindling](/pilze/marasmius-epiphylloides-efeublatt-schwindling)\
 [Marasmius epiphyllus = Aderblättriger Schwindling](/pilze/marasmius-epiphylloides-efeublatt-schwindling)\
-[Marasmius hudsonii = Stechpalmen-Schwindling](pilze/marasmius-hudsonii-stechpalmen-schwindling)  
+[Marasmius hudsonii = Stechpalmen-Schwindling](/pilze/marasmius-hudsonii-stechpalmen-schwindling)\
 [Marasmius limosus = Schilf-Schwindling](/pilze/marasmius-limosus-schilf-schwindling)\
 [Marasmius oreades = Nelkenschwindling](/pilze/marasmius-oreades-nelkenschwindling)\
-[Marasmiellus perforans = Nadelschwindling, Stinkschwindling](/pilze/marasmiellus-perforans-nadelschwindling-stinkschwindling)\
 [Marasmius prasiosmus = Großer Knoblauchschwindling](/pilze/marasmius-prasiosmus-großer-knoblauchschwindling)\
 [Marasmius quercophilus = Gedrängtblättriger Schwindling](/pilze/marasmius-quercophilus-gedrängtblättriger-schwindling)\
 [Marasmius rotula = Halsbandschwindling](/pilze/marasmius-rotula-halsbandschwindling)\
