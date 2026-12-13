@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/tremella_foliacea_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+14.12.2026: Ganzjährig, vor allem aber in feuchten frostfreien Wintermonaten ist unser aktueller [Fundkorbpilz](AA "Glossar-"), der Rotbraune Zitterling *Tremella foliacea*, zu finden. Er besiedelt vorzugsweise am Boden liegende tote Laubholzäste und besteht aus rotbraunen wellig verbogenen Lappen, die im Alter dunkelbraun verfärben. Seine Sporen werden auf der gesamten Oberfläche gebildet. (Dieter Gewalt) [Mehr lesen >](/pilze/tremella-foliacea-rotbrauner-zitterlling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/lentinula_edodes_03_wi.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 08.12.2026: Einen gewissen Mikroskopieraufwand hat unser heutiger aktueller [Fundkorbpilz](AA "Glossar-") schon noch erfordert, aber der unangenehm bittere aber nicht scharfe Geschmack war bereits richtungsweisend, um den Ockerblättrigen Zinnobertäubling *Russula pseudointegra* zu bestimmen. Er wuchs bei Eichen in unserer Dietzenbacher Parkanlage, in der ein für die Art obligatorischer Kalkgehalt im Boden durch frühere Bautätigkeit gegeben ist. (Dieter Gewalt) [Mehr lesen >](/pilze/russula-pseudointegra-ockerblättriger-zinnobertäubling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/byssonectria_terrestris_01_nk.jpg" %}
-{% include abbildung_ende.html %}
-
-07.12.2026: Unseren heutigen aktuellen [Fundkorbpilz](AA "Glossar-"), das Spindelsporige Aggregatbecherchen *Byssonectria terrestris*, haben wir vor kurzem in einem Mischwald bei Dietzenbach in der feuchten Laubstreu gefunden. Die Schönheit dieser gesellig wachsenden Winzlinge ist nur mit einer gut vergrößernden Lupe zu erkennen und die Bestimmung nicht ganz einfach. (Dieter Gewalt) [Mehr lesen >](/pilze/byssonectria-terrestris-spindelsporiges-aggregatbecherchen)
 
 <div style="clear:  both"></div>
 
