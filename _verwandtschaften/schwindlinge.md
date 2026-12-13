@@ -64,6 +64,7 @@ Mit ausführlichen Porträts im Fundkorb enthaltene Pilzarten, die den Namen „
 [Calyptella capula = Mützenförmiger Schüsselschwindling](/pilze/calyptella-capula-mützenförmiger-schüsselschwindling)\
 [Crinipellis scabella = Haarschwindling, Fasermützchen](/pilze/crinipellis-scabella-haarschwindling-fasermützchen)\
 [Gymnopus inodorus = Geruchloser Schwindling](/pilze/gymnopus-inodorus-geruchloser-schwindling)\
+[Marasmiellus candidus = Weißer Zwergschwindling](/pilze/marasmiellus-candidus-weißer-zwergschwindling)\
 [Marasmiellus perforans = Nadelschwindling, Stinkschwindling](/pilze/marasmiellus-perforans-nadelschwindling-stinkschwindling)\
 [Marasmiellus ramealis = Ästchenschwindling](/pilze/marasmiellus-ramealis)\
 [Marasmiellus tricolor = Dreifarbiger Zwergschwindling](/pilze/marasmiellus-tricolor-dreifarbiger-zwergtintling)\
@@ -76,9 +77,12 @@ Mit ausführlichen Porträts im Fundkorb enthaltene Pilzarten, die den Namen „
 [Marasmius epiphyllus = Aderblättriger Schwindling](/pilze/marasmius-epiphylloides-efeublatt-schwindling)\
 [Marasmius limosus = Schilf-Schwindling](/pilze/marasmius-limosus-schilf-schwindling)\
 [Marasmius oreades = Nelkenschwindling](/pilze/marasmius-oreades-nelkenschwindling)\
+[Marasmiellus perforans = Nadelschwindling, Stinkschwindling](/pilze/marasmiellus-perforans-nadelschwindling-stinkschwindling)\
+[Marasmius prasiosmus = Großer Knoblauchschwindling](/pilze/marasmius-prasiosmus-großer-knoblauchschwindling)\
 [Marasmius quercophilus = Gedrängtblättriger Schwindling](/pilze/marasmius-quercophilus-gedrängtblättriger-schwindling)\
 [Marasmius rotula = Halsbandschwindling](/pilze/marasmius-rotula-halsbandschwindling)\
 [Marasmius scorodonius = Echter Knoblauch-Schwindling](/pilze/marasmius-scorodonius-echter-knoblauch-schwindling)\
+[Marasmius setosus = Niederliegender Schwindling](/pilze/marasmius-setosus-niederliegender-schwindling)  
 [Marasmius torquescens = Ledergelber Schwindling](/pilze/marasmius-torquescens-ledergelber-schwindling)\
 [Marasmius ventalloi = Gelbblättriger Schwindling](/pilze/marasmius-ventalloi-gelbblättriger-schwindling)\
 [Marasmius wettsteinii = Nadelstreu-Käsepilzchen](/pilze/marasmius-wettsteinii-nadelstreu-käsepilzchen)\
