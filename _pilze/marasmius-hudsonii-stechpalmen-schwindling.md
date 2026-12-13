@@ -32,4 +32,5 @@ Mehr über die Familie der Schwindlingsartigen (*Marasmiaceae*) [erfahren Sie hi
 
 Weitere Pilzarten an Stechpalmen:\
 [Trochila ilicina = Stechpalmen-Deckelbecherchen](/pilze/trochila-ilicina-stechpalmen-deckelbecherchen)\
-[Retiarius superficiaris = Pollenfänger](/pilze/retiarius-superficiaris-pollenfänger)
+[Retiarius superficiaris = Pollenfänger](/pilze/retiarius-superficiaris-pollenfänger)  
+Phacidium lauri = Lorbeer-Schneepilz
