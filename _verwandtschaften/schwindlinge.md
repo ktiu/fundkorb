@@ -75,6 +75,7 @@ Mit ausführlichen Porträts im Fundkorb enthaltene Pilzarten, die den Namen „
 [Marasmius curreyi = Grasschwindling](/pilze/marasmius-curreyi-grasschwindling)\
 [Marasmius epiphylloides = Efeublatt-Schwindling](/pilze/marasmius-epiphylloides-efeublatt-schwindling)\
 [Marasmius epiphyllus = Aderblättriger Schwindling](/pilze/marasmius-epiphylloides-efeublatt-schwindling)\
+[Marasmius hudsonii = Stechpalmen-Schwindling](pilze/marasmius-hudsonii-stechpalmen-schwindling)  
 [Marasmius limosus = Schilf-Schwindling](/pilze/marasmius-limosus-schilf-schwindling)\
 [Marasmius oreades = Nelkenschwindling](/pilze/marasmius-oreades-nelkenschwindling)\
 [Marasmiellus perforans = Nadelschwindling, Stinkschwindling](/pilze/marasmiellus-perforans-nadelschwindling-stinkschwindling)\
@@ -82,7 +83,7 @@ Mit ausführlichen Porträts im Fundkorb enthaltene Pilzarten, die den Namen „
 [Marasmius quercophilus = Gedrängtblättriger Schwindling](/pilze/marasmius-quercophilus-gedrängtblättriger-schwindling)\
 [Marasmius rotula = Halsbandschwindling](/pilze/marasmius-rotula-halsbandschwindling)\
 [Marasmius scorodonius = Echter Knoblauch-Schwindling](/pilze/marasmius-scorodonius-echter-knoblauch-schwindling)\
-[Marasmius setosus = Niederliegender Schwindling](/pilze/marasmius-setosus-niederliegender-schwindling)  
+[Marasmius setosus = Niederliegender Schwindling](/pilze/marasmius-setosus-niederliegender-schwindling)\
 [Marasmius torquescens = Ledergelber Schwindling](/pilze/marasmius-torquescens-ledergelber-schwindling)\
 [Marasmius ventalloi = Gelbblättriger Schwindling](/pilze/marasmius-ventalloi-gelbblättriger-schwindling)\
 [Marasmius wettsteinii = Nadelstreu-Käsepilzchen](/pilze/marasmius-wettsteinii-nadelstreu-käsepilzchen)\
