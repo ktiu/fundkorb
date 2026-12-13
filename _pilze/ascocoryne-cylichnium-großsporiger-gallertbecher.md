@@ -10,15 +10,15 @@ profil:
   autor_in: Dieter Gewalt
 hauptbild:
   anzeige: false
-  datei: /bilder/ascocoryne_cylichnium_02_nk.jpg
+  datei: /bilder/ascocoryne_cylichnium_01_cw.jpg
 literatur:
   - text: "Breitenbach & Kränzlin: Pilze der Schweiz Band 1, Nr. 166"
   - url: https://www.natur-in-nrw.de/HTML/Pilze/Ascomycota/PAS-16.html
   - url: http://www.pilzflora-ehingen.de/pilzflora/arthtml/acylichnium.php
 ---
 {% include abbildung_start.html stil="standard" %}
-{% include bild.html datei="/bilder/ascocoryne_cylichnium_02_nk.jpg" %}
-{% include abbildung_ende.html legende="Foto: Norbert Kühnberger" %}
+{% include bild.html datei="/bilder/ascocoryne_cylichnium_01_cw.jpg" %}
+{% include abbildung_ende.html legende="Foto: Christian Weinkötz" %}
 
 Beim Fund kleiner, kreisel- oder scheibenförmiger [Ascomyzeten](Ascomyzeten "Glossar"), deren Fruchtkörper knäuelig aneinandergedrängt und sich gegenseitig verformend auf Totholz, gern auf Baumstümpfen wachsen, ist unbedingt die Gattung *Ascocoryne* in Betracht zu ziehen. Der hier gezeigte Großsporige Gallertbecher ist eine von den zwei häufig in der Literatur genannnten Arten. Die zweite ist der [Fleischrote Gallertbecher *Ascocoryne sarcoides*](/pilze/ascocoryne-sarcoides-fleischroter-gallertbecher), aber es gibt weitere und sie sind im Feld kaum voneinander zu unterscheiden. Sie sind stiellos oder minimal kurz gestielt, von fleischrosa, violetter bis dunkelvioletter Farbe und gelatinöser Konsistenz; Einzelfruchtkörper werden maximal 2 Zentimeter breit und bis zu 8 mm hoch. Eine sichere Unterscheidung ist nur durch mikroskopische Untersuchung reifer Sporen möglich.
 
