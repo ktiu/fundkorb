@@ -27,7 +27,7 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/leucogyrophana_mollusca_01_dg.jpg" %}
+{% include bild.html datei="/bilder/leucogyrophana_mollusca_02_dg.png" %}
 {% include abbildung_ende.html %}
 
 15.12.2026: Unter den flächig an Holz wachsenden Pilzen gibt es einige überaus attraktive Arten. Mein ganz persönlicher Favorit und aktueller [Fundkorbpilz](AA "Glossar-") ist der Kiefernfältling *Leucogyrophana mollusca*. Sowohl im Anfangsstadium als auch ausgewachsen bietet er dem Betrachter einen reizvollen Anblick. Mit seiner orange-gelben Farbe und weichen Konsistenz erinnert er an den Falschen Pfifferling, mit dem er tatsächlich verwandt ist.  (Dieter Gewalt) [Mehr lesen >](/pilze/leucogyrophana-mollusca-kiefernfältling)
