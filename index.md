@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/leucogyrophana_mollusca_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+15.12.2026: Unter den flächig an Holz wachsenden Pilzen gibt es einige überaus attraktive Arten. Mein ganz persönlicher Favorit und aktueller [Fundkorbpilz](AA "Glossar-") ist der Kiefernfältling *Leucogyrophana mollusca*. Sowohl im Anfangsstadium als auch ausgewachsen bietet er dem Betrachter einen reizvollen Anblick. Mit seiner orange-gelben Farbe und weichen Konsistenz erinnert er an den Falschen Pfifferling, mit dem er tatsächlich verwandt ist.  (Dieter Gewalt) [Mehr lesen >](/pilze/leucogyrophana-mollusca-kiefernfältling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/tremella_foliacea_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 09.12.2026: Fast immer werden sie übersehen, diese zierlichen Binsenkeulchen (*Typhula filiformis*). Oder für Gräser gehalten. Selbst wenn unser aktueller [Fundkorbpilz](AA "Glossar-") so massenhaft in der Laubschicht erscheint wie auf dem beigefügten Foto und bis zu 8 cm hoch wird. Solche herdenartigen Vorkommen sind sogar eher die Regel als die Ausnahme. (Dieter Gewalt) [Mehr lesen >](/pilze/typhula-filiformis-binsenkeule)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/russula_pseudointegra_02_ar.jpg" %}
-{% include abbildung_ende.html %}
-
-08.12.2026: Einen gewissen Mikroskopieraufwand hat unser heutiger aktueller [Fundkorbpilz](AA "Glossar-") schon noch erfordert, aber der unangenehm bittere aber nicht scharfe Geschmack war bereits richtungsweisend, um den Ockerblättrigen Zinnobertäubling *Russula pseudointegra* zu bestimmen. Er wuchs bei Eichen in unserer Dietzenbacher Parkanlage, in der ein für die Art obligatorischer Kalkgehalt im Boden durch frühere Bautätigkeit gegeben ist. (Dieter Gewalt) [Mehr lesen >](/pilze/russula-pseudointegra-ockerblättriger-zinnobertäubling)
 
 <div style="clear:  both"></div>
 
