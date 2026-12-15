@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/hypoxylon_fuscum_03_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+16.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist die Rotbraune Kohlenbeere *Hypoxylon fuscum*. Dieser kleine [Pyrenomyzet](<Pyrenomyzeten "Glossar">) ist ganzjährig vor allem auf der Rinde toter Äste von Hasel und Erle zu finden, seltener an anderen Laubhölzern. Das Substrat ist zumindest eine wichtige Bestimmungshilfe, wenngleich manche Kohlenbeeren nur anhand mikroskopischer Merkmale sicher zu identifizieren sind. *Hypoxylon fuscum* hat glatte, seitlich abgeflachte Sporen mit den Maßen 12 - 15 x 5 - 7 µm.  (Dieter Gewalt) [Mehr lesen >](/pilze/hypoxylon-fuscum-rotbraune-kohlenbeere)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/leucogyrophana_mollusca_02_dg.png" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 10.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") gehört zu den Kremplingen, die [saprobiontisch](saprobiontisch "Glossar") an Holz wachsen und für die deshalb eine eigene Gattung geschaffen worden ist: die Holzkremplinge. Zu ihnen gehören gerade mal zwei Arten, von denen der Muschelkrempling *Tapinella panuoides* die weitaus seltenere ist und sich aufgrund ihrer muschelförmigen Hüte und nahezu fehlenden Stiele deutlich vom häufigen Samtfußkrempling unterscheidet. Nach der Umgruppierung sollte er jetzt Muschelholzkrempling heißen. (Dieter Gewalt) [Mehr lesen >](/pilze/tapinella-panuoides-muschelkrempling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/typhula_filiformis-01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-09.12.2026: Fast immer werden sie übersehen, diese zierlichen Binsenkeulchen (*Typhula filiformis*). Oder für Gräser gehalten. Selbst wenn unser aktueller [Fundkorbpilz](AA "Glossar-") so massenhaft in der Laubschicht erscheint wie auf dem beigefügten Foto und bis zu 8 cm hoch wird. Solche herdenartigen Vorkommen sind sogar eher die Regel als die Ausnahme. (Dieter Gewalt) [Mehr lesen >](/pilze/typhula-filiformis-binsenkeule)
 
 <div style="clear:  both"></div>
 
