@@ -17,12 +17,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/clitocybula_lacerata_01_md.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/marasmius_setosus_01_xx.png" nocrop=true %}
 {% include bild.html datei="/bilder/psathyrella_bipellis_02_wi.jpg" nocrop=true %}
-{% include bild.html datei="/bilder/cyphella_ferruginea_01_wi.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Marasmius setosus](/pilze/marasmius-setosus-niederliegender-schwindling) - - - - - - - - - - - - [Psathyrella bipellis](/pilze/psathyrella-bipellis-purpurner-mürbling) - - - - - - - - - - - - [Cyphella ferruginea](/pilze/cyphella-ferruginea-tannen-fingerhut)
+[Clitocybula lacerata](/pilze/clitocybula-lacerata-fransiger-faserrübling) - - - - - - - - - - - - [Marasmius setosus](/pilze/marasmius-setosus-niederliegender-schwindling) - - - - - - - - - - - - [Psathyrella bipellis](/pilze/psathyrella-bipellis-purpurner-mürbling)
 
 **Aktueller Fundkorbpilz:**
 
