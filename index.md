@@ -22,7 +22,7 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include bild.html datei="/bilder/marasmius_setosus_01_xx.png" nocrop=true %}
 {% include abbildung_ende.html %}
 
-Marasmius hudsonii - - - - - - - - - - - - - - [Clitocybula lacerata](/pilze/clitocybula-lacerata-fransiger-faserrübling) - - - - - - - - - - - - - [Marasmius setosus](/pilze/marasmius-setosus-niederliegender-schwindling)
+[Marasmius hudsonii](/pilze/marasmius-hudsonii-stechpalmen-schwindling) - - - - - - - - - - - - - - [Clitocybula lacerata](/pilze/clitocybula-lacerata-fransiger-faserrübling) - - - - - - - - - - - - - [Marasmius setosus](/pilze/marasmius-setosus-niederliegender-schwindling)
 
 **Aktueller Fundkorbpilz:**
 
