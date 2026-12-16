@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/arrhenia-retiruga_02_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+17.12.2026: : Kaum ist es bei uns im Dezember mit bis zu 10°C ungewöhnlich warm geworden, sind auch schon die ersten Pilze da. Darunter ein aktueller [Fundkorbpilz](AA "Glossar-"). Er ist mir als helle Fleckchen in moosiger Rasenfläche in unserer Dietzenbacher Parkanlage aufgefallen. Bei näherer Betrachtung hat sich der etwa 3 mm große Winzling als Schüsselförmiger Adermoosling *Arrhenia retiruga* verraten. Wichtiges Kennzeichen neben der hellgrauen Farbe und der papierdünnen schalenförmigen Fruchtkörper: die Unterseiten sind glatt. (Dieter Gewalt) [Mehr lesen >](/pilze/arrhenia-retiruga-schüsselförmiger-adermoosling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/hypoxylon_fuscum_03_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 11.12.2026: Wenn übliche Pilze Mangelware sind müssen auch auch mal winzige Arten, für die sich kaum jemand interessiert, als aktueller [Fundkorbpilz](AA "Glossar-") vorgestellt werden. Ein solches Beispiel ist die Gras-Spaltlippe *Lophodermium gramineum*, die man an vertrockneten Grashalmen finden kann und am besten mit einer gut vergrößernden Lupe betrachtet. (Dieter Gewalt) [Mehr lesen >](/pilze/lophodermium-gramineum-gras-spaltlippe)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/tapinella_panuoides_01_dg.jpeg" %}
-{% include abbildung_ende.html %}
-
-10.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") gehört zu den Kremplingen, die [saprobiontisch](saprobiontisch "Glossar") an Holz wachsen und für die deshalb eine eigene Gattung geschaffen worden ist: die Holzkremplinge. Zu ihnen gehören gerade mal zwei Arten, von denen der Muschelkrempling *Tapinella panuoides* die weitaus seltenere ist und sich aufgrund ihrer muschelförmigen Hüte und nahezu fehlenden Stiele deutlich vom häufigen Samtfußkrempling unterscheidet. Nach der Umgruppierung sollte er jetzt Muschelholzkrempling heißen. (Dieter Gewalt) [Mehr lesen >](/pilze/tapinella-panuoides-muschelkrempling)
 
 <div style="clear:  both"></div>
 
