@@ -24,3 +24,9 @@ Wer diese winzigen Becherchen finden möchte, sollte sie bei ausreichend Luftfeu
 {% include abbildung_ende.html legende="Fund vom 08.02.2020 im Gebiet Falltorhaus bei Mörfelden, TK 6017.3.1 -- Die winzigen Pilze versursachen das hier gezeigte Schadbild an Rindenmoos" %}
 
 Die Art wird auch *Moosiger Fingerhut* genannt und gilt als selten, ist allerding auch nur bei gezielter Suche auffindbar. Vor allem während der Wintermonate scheint sie nach meinen Beobachtungen sogar ausgesporochen häufig zu sein. Sie wird, was den Finder überraschen mag, zu den Blätterpilzen und hier zu den Risspilzartigen (*Inocybaceae*) gestellt.
+
+{% include abbildung_start.html stil="mittel" %}
+{% include bild.html datei="/bilder/chromocyphella_muscicolor_04_vs.jpg" %}
+{% include abbildung_ende.html legende="Mikrofoto Sporen von Vitus Schäfftlein" %}
+
+Im Gegensatz zu einigen ähnlichen Arten ist das Sporenpulver nicht weiß, sondern bräunlich. Die rundlichen feinwarzigen Sporen messen 7 - 10 x 6 - 8,5 µm.
