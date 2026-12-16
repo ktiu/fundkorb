@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-16.12.2026: [Hypoxylon fuscum - Rotbraune Kohlenbeere](/pilze/hypoxylon-fuscum-rotbraune-kohlenbeere)  
+17.12.2026: [Arrhenia retiruga - Schüsselförmiger Adermoosling](/pilze/arrhenia-retiruga-schüsselförmiger-adermoosling)  
+16.12.2026: [Hypoxylon fuscum - Rotbraune Kohlenbeere](/pilze/hypoxylon-fuscum-rotbraune-kohlenbeere)\
 15.12.2026: [Leucogyrophana mollusca - Kiefernfältling](/pilze/leucogyrophana-mollusca-kiefernfältling)\
 14.12.2026: [Tremella foliacea - Rotbrauner Zitterling](/pilze/tremella-foliacea-rotbrauner-zitterlling)\
 13.12.2026: [Lentinula edodes - Shiitake](/pilze/lentinula-edodes-shiitake)\
