@@ -17,12 +17,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/phacidium_lauri_01_vs.jpeg" nocrop=true %}
 {% include bild.html datei="/bilder/marasmius_hudsonii_01_xx.png" nocrop=true %}
 {% include bild.html datei="/bilder/clitocybula_lacerata_01_md.jpg" nocrop=true %}
-{% include bild.html datei="/bilder/marasmius_setosus_01_xx.png" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Marasmius hudsonii](/pilze/marasmius-hudsonii-stechpalmen-schwindling) - - - - - - - - - - - - - - [Clitocybula lacerata](/pilze/clitocybula-lacerata-fransiger-faserrübling) - - - - - - - - - - - - - [Marasmius setosus](/pilze/marasmius-setosus-niederliegender-schwindling)
+[Phacidium lauri](/pilze/phacidium-lauri-lorbeer-schneepilz) - - - - - - - - - - - - - - [Marasmius hudsonii](/pilze/marasmius-hudsonii-stechpalmen-schwindling) - - - - - - - - - - - - - - [Clitocybula lacerata](/pilze/clitocybula-lacerata-fransiger-faserrübling)
 
 **Aktueller Fundkorbpilz:**
 
