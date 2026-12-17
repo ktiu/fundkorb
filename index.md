@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/coriolopsis_gallica_05_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+18.12.2026: Der hier abgebildete aktuelle [Fundkorbpilz](AA "Glossar-") stammt von einer Exkursion im Frankfurter Stadtwald nahe dem Maunzenweiher. Sein Name: Braune Borstentramete *Coriolopsis gallica*. Er wuchs [semipileat](semipileat "Glossar") mit abstehenden Hutkanten an einem toten, noch berindeten Buchenstamm, an dem er die Unterseite auf einer Länge von ca. 50 cm überzog und nur an der Stammseite abstehende Hutkanten bildete. (Dieter Gewalt) [Mehr lesen >](/pilze/coriolopsis-gallica-braune-borstentramete)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/arrhenia-retiruga_02_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 12.12.2026: Eine Gruppe winziger weißer und bezaubernd schöner Helmlinge mit Basalscheibchen auf der Rinde einer Weide weckte reges Interesse bei einigen Freunden. Für mich war es ein alter Bekannter, den ich auf Anhieb benennen konnte. Es handelte sich um den Körnigen Rindenhelmling *Mycena adscendens* (auch Zarter Helmling genannt), unseren aktuellen [Fundkorbpilz](AA "Glossar-"). Er ist seit Jahren regelmäßiger Gast in unserer Dietzenbacher Parkanlage. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-adscendens-zarter-helmling-körniger-rindenhelmling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/lophodermium_gramineum_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-11.12.2026: Wenn übliche Pilze Mangelware sind müssen auch auch mal winzige Arten, für die sich kaum jemand interessiert, als aktueller [Fundkorbpilz](AA "Glossar-") vorgestellt werden. Ein solches Beispiel ist die Gras-Spaltlippe *Lophodermium gramineum*, die man an vertrockneten Grashalmen finden kann und am besten mit einer gut vergrößernden Lupe betrachtet. (Dieter Gewalt) [Mehr lesen >](/pilze/lophodermium-gramineum-gras-spaltlippe)
 
 <div style="clear:  both"></div>
 
