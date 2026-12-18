@@ -27,6 +27,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/phlebia_radiata_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+19.12.2026: Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Orangerote Kammpilz *Phlebia radiata*, hat sich unübersehbar mal wieder in unserer Dietzenbacher Parkanlage blicken lassen. Er gehört zweifellos zu den schönsten und auffälligsten Rindenpilzen. In seiner optimalen Entwicklungsphase ist er leicht und sicher durch Vergleich mit passenden Abbildungen zu erkennen. Was so aussieht wie auf dem Foto ist auch einer! (Dieter Gewalt) [Mehr lesen >](/pilze/phlebia-radiata-orangeroter-kammpilz)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/coriolopsis_gallica_05_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -71,14 +79,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 13.12.2026: Wenn es in freier Natur kaum bemerkenswerte Pilze gibt, wird man in Supermärkten, Feinkostgeschäften oder Zuchtbetrieben fündig. Besondere Beachtung verdient hier unser aktueller [Fundkorbpilz](AA "Glossar-"), der in Ostasien heimische Shiitake *Lentinula edodes*.  Da er wichtige Vitamine, Proteine und Mineralstoffe enthält, die das Immunsystem stärken, gilt er als wertvoller Vitalpilz. (Dieter Gewalt) [Mehr lesen >](/pilze/lentinula-edodes-shiitake)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/mycena_adscendens_01_nk.jpg" %}
-{% include abbildung_ende.html %}
-
-12.12.2026: Eine Gruppe winziger weißer und bezaubernd schöner Helmlinge mit Basalscheibchen auf der Rinde einer Weide weckte reges Interesse bei einigen Freunden. Für mich war es ein alter Bekannter, den ich auf Anhieb benennen konnte. Es handelte sich um den Körnigen Rindenhelmling *Mycena adscendens* (auch Zarter Helmling genannt), unseren aktuellen [Fundkorbpilz](AA "Glossar-"). Er ist seit Jahren regelmäßiger Gast in unserer Dietzenbacher Parkanlage. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-adscendens-zarter-helmling-körniger-rindenhelmling)
 
 <div style="clear:  both"></div>
 
