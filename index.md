@@ -10,6 +10,10 @@ footer_scripts:
 ---
  {% include pilzsuche.html %} 
 
+{% include abbildung_start.html stil="standard" %}
+{% include bild.html datei="/bilder/weihnachten_01_dg.png" %}
+{% include abbildung_ende.html %}
+
 Neuer Exkursionstermin:\
 **Der Weihnachtswald und seine Pilze** am **Samstag, 26. Dezember 2026**, 10:00 Uhr\
 Hier geht's [zur Anmeldung >](/termine)
