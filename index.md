@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/chondrostereum_purpureum_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+20.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist einer, der durch seine schöne violette Farbe auffällt. Der Violette Schichtpilz *Chondrostereum purpureum* ist ganzjährig an Laubhölzern zu finden, mit Abstand am häufigsten an Rotbuche. In unserer Dietzenbacher Parkanlage wächst er wie schon seit einigen Jahren am Stammgrund einer noch lebenden Birke. Das hier gezeigte Foto stammt von einem Stapel lagernder Buchenstämme. (Dieter Gewalt) [Mehr lesen >](/pilze/chondrostereum-purpureum-violetter-schichtpilz)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/phlebia_radiata_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 14.12.2026: Ganzjährig, vor allem aber in feuchten frostfreien Wintermonaten ist unser aktueller [Fundkorbpilz](AA "Glossar-"), der Rotbraune Zitterling *Tremella foliacea*, zu finden. Er besiedelt vorzugsweise am Boden liegende tote Laubholzäste und besteht aus rotbraunen wellig verbogenen Lappen, die im Alter dunkelbraun verfärben. Seine Sporen werden auf der gesamten Oberfläche gebildet. (Dieter Gewalt) [Mehr lesen >](/pilze/tremella-foliacea-rotbrauner-zitterlling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/lentinula_edodes_03_wi.jpg" %}
-{% include abbildung_ende.html %}
-
-13.12.2026: Wenn es in freier Natur kaum bemerkenswerte Pilze gibt, wird man in Supermärkten, Feinkostgeschäften oder Zuchtbetrieben fündig. Besondere Beachtung verdient hier unser aktueller [Fundkorbpilz](AA "Glossar-"), der in Ostasien heimische Shiitake *Lentinula edodes*.  Da er wichtige Vitamine, Proteine und Mineralstoffe enthält, die das Immunsystem stärken, gilt er als wertvoller Vitalpilz. (Dieter Gewalt) [Mehr lesen >](/pilze/lentinula-edodes-shiitake)
 
 <div style="clear:  both"></div>
 
