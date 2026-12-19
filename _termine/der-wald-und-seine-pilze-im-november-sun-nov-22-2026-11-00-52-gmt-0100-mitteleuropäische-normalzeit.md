@@ -12,4 +12,4 @@ Warum nicht mal einen der Weihnachtsfeiertage zu einem Waldspaziergang nutzen? Z
 
 Die Teilnahmegebühr für die etwa dreistündige Wanderung beträgt 25 Euro. Begleitende Kinder sind natürlich kostenlos. Eine Teilnahme ist nur nach bestätigter Anmeldung möglich. Der Treffpunkt wird in der Anmeldebestätigung mitgeteilt.
 
-
+##### **Unser Anmelde-Button funktioniert zur Zeit nicht! Bitte melden Sie sich mit gewünschter Teilnehmerzahl per Mail an dgewalt@web.de an. Für den Umstand bitte ich um Entschuldigung.**
