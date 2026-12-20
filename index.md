@@ -21,14 +21,22 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/schizophyllum_amplum_01_dg.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/phacidium_lauri_01_vs.jpeg" nocrop=true %}
 {% include bild.html datei="/bilder/marasmius_hudsonii_01_xx.png" nocrop=true %}
-{% include bild.html datei="/bilder/clitocybula_lacerata_01_md.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Phacidium lauri](/pilze/phacidium-lauri-lorbeer-schneepilz) - - - - - - - - - - - - - - [Marasmius hudsonii](/pilze/marasmius-hudsonii-stechpalmen-schwindling) - - - - - - - - - - - - - - [Clitocybula lacerata](/pilze/clitocybula-lacerata-fransiger-faserrübling)
+[Schizophyllum amplum](/pilze/schizophyllum-amplum-judasöhrchen-pappel-becherrindenschwamm) - - - - - - - - - - - - - [Phacidium lauri](/pilze/phacidium-lauri-lorbeer-schneepilz) - - - - - -  - - - - - - [Marasmius hudsonii](/pilze/marasmius-hudsonii-stechpalmen-schwindling)
 
 **Aktueller Fundkorbpilz:**
+
+{% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/postia_tephroleuca_01_nk.jpg" %}
+{% include abbildung_ende.html %}
+
+21.12.2026: Es gibt einige weiße oder grauweißliche Saftporlinge, die ohne Beachtung mikroskopischer Merkmale nicht immer leicht zu unterscheiden sind. Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Grauweiße Saftporling *Postia tephroleuca*, gehört zu den dickfleischigen, nicht bitteren und niemals rein weißen Arten. Er ist nicht selten und wächst an totem Laubholz. Oft sind mehrere Hüte dachziegelig oder seitlich miteinander verwachsen. (Dieter Gewalt) Mehr lesen >
+
+<div style="clear:  both"></div>
 
 {% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/chondrostereum_purpureum_01_dg.jpg" %}
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 15.12.2026: Unter den flächig an Holz wachsenden Pilzen gibt es einige überaus attraktive Arten. Mein ganz persönlicher Favorit und aktueller [Fundkorbpilz](AA "Glossar-") ist der Kiefernfältling *Leucogyrophana mollusca*. Sowohl im Anfangsstadium als auch ausgewachsen bietet er dem Betrachter einen reizvollen Anblick. Mit seiner orange-gelben Farbe und weichen Konsistenz erinnert er an den Falschen Pfifferling, mit dem er tatsächlich verwandt ist.  (Dieter Gewalt) [Mehr lesen >](/pilze/leucogyrophana-mollusca-kiefernfältling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/tremella_foliacea_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-14.12.2026: Ganzjährig, vor allem aber in feuchten frostfreien Wintermonaten ist unser aktueller [Fundkorbpilz](AA "Glossar-"), der Rotbraune Zitterling *Tremella foliacea*, zu finden. Er besiedelt vorzugsweise am Boden liegende tote Laubholzäste und besteht aus rotbraunen wellig verbogenen Lappen, die im Alter dunkelbraun verfärben. Seine Sporen werden auf der gesamten Oberfläche gebildet. (Dieter Gewalt) [Mehr lesen >](/pilze/tremella-foliacea-rotbrauner-zitterlling)
 
 <div style="clear:  both"></div>
 
