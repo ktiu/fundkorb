@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-20,12.2026: [Chondrostereum purpureum - Violetter Schichtpilz](/pilze/chondrostereum-purpureum-violetter-schichtpilz)  
+21.12.2026: [Postia tephroleuca - Grauweißer Saftporling](/pilze/postia-tephroleuca-grauweißer-saftporling)  
+20.12.2026: [Chondrostereum purpureum - Violetter Schichtpilz](/pilze/chondrostereum-purpureum-violetter-schichtpilz)\
 19.12.2026: [Phlebia radiata - Orangeroter Kammpilz](/pilze/phlebia-radiata-orangeroter-kammpilz)\
 18.12.2026: [Coriolopsis gallica - Braune Borstentramete](/pilze/coriolopsis-gallica-braune-borstentramete)\
 17.12.2026: [Arrhenia retiruga - Schüsselförmiger Adermoosling](/pilze/arrhenia-retiruga-schüsselförmiger-adermoosling)\
