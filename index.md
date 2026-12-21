@@ -34,7 +34,7 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include bild.html datei="/bilder/postia_tephroleuca_01_nk.jpg" %}
 {% include abbildung_ende.html %}
 
-21.12.2026: Es gibt einige weiße oder grauweißliche Saftporlinge, die ohne Beachtung mikroskopischer Merkmale nicht immer leicht zu unterscheiden sind. Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Grauweiße Saftporling *Postia tephroleuca*, gehört zu den dickfleischigen, nicht bitteren und niemals rein weißen Arten. Er ist nicht selten und wächst an totem Laubholz. Oft sind mehrere Hüte dachziegelig oder seitlich miteinander verwachsen. (Dieter Gewalt) Mehr lesen >
+21.12.2026: Es gibt einige weiße oder grauweißliche Saftporlinge, die ohne Beachtung mikroskopischer Merkmale nicht immer leicht zu unterscheiden sind. Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Grauweiße Saftporling *Postia tephroleuca*, gehört zu den dickfleischigen, nicht bitteren und niemals rein weißen Arten. Er ist nicht selten und wächst an totem Laubholz. Oft sind mehrere Hüte dachziegelig oder seitlich miteinander verwachsen. (Dieter Gewalt) [Mehr lesen >](/pilze/postia-tephroleuca-grauweißer-saftporling)
 
 <div style="clear:  both"></div>
 
