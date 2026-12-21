@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/mycena_meliigena_02_uvs.jpg" %}
+{% include abbildung_ende.html %}
+
+22.12.2026: Rindenhelmlinge sind eine kleine Gruppe winziger Helmlinge, die leicht übersehen werden, aus der Nähe betrachtet aber ihre oft erstaunliche Schönheit offenbaren. In unserer Dietzenbacher Parkanlage sind fast alle Arten vor allem in der kalten Jahreszeit an Weiden und Ahornbäumen zu beobachten, so auch jetzt wieder unser aktueller [Fundkorbpilz](AA "Glossar-"), der leicht als Rötlicher Rindenhelmling *Mycena meliigena* zu identifizieren war. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-meliigena-rötlicher-rindenhelmling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/postia_tephroleuca_01_nk.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 16.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist die Rotbraune Kohlenbeere *Hypoxylon fuscum*. Dieser kleine [Pyrenomyzet](<Pyrenomyzeten "Glossar">) ist ganzjährig vor allem auf der Rinde toter Äste von Hasel und Erle zu finden, seltener an anderen Laubhölzern. Das Substrat ist zumindest eine wichtige Bestimmungshilfe, wenngleich manche Kohlenbeeren nur anhand mikroskopischer Merkmale sicher zu identifizieren sind. *Hypoxylon fuscum* hat glatte, seitlich abgeflachte Sporen mit den Maßen 12 - 15 x 5 - 7 µm.  (Dieter Gewalt) [Mehr lesen >](/pilze/hypoxylon-fuscum-rotbraune-kohlenbeere)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/leucogyrophana_mollusca_02_dg.png" %}
-{% include abbildung_ende.html %}
-
-15.12.2026: Unter den flächig an Holz wachsenden Pilzen gibt es einige überaus attraktive Arten. Mein ganz persönlicher Favorit und aktueller [Fundkorbpilz](AA "Glossar-") ist der Kiefernfältling *Leucogyrophana mollusca*. Sowohl im Anfangsstadium als auch ausgewachsen bietet er dem Betrachter einen reizvollen Anblick. Mit seiner orange-gelben Farbe und weichen Konsistenz erinnert er an den Falschen Pfifferling, mit dem er tatsächlich verwandt ist.  (Dieter Gewalt) [Mehr lesen >](/pilze/leucogyrophana-mollusca-kiefernfältling)
 
 <div style="clear:  both"></div>
 
