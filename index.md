@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/schizopora_paradoxa_03_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+23.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Veränderliche Spaltporling *Schizopora paradoxa*. Den Beinamen „veränderlich“ trägt dieser häufige, geradezu allgegenwärtige Pilz zurecht. Er ist so veränderlich, dass es schon paradox erscheint. Sein [Hymenium](<Hymenium "Glossar">) kann porig, [daedaloid](<daedaloid "Glossar">) lamellig oder so irregulär zerschlitzt sein, dass es fast schon stachelig aussieht und man glauben könnte, einen nicht bestimmbaren [Resupinatporling](<resupinat "Glossar">) vor sich zu haben. Er wächst auf toten Laubholzzweigen, -ästen oder -stämmen und verursacht im befallenen Holz eine Weißfäule. (Dieter Gewalt) [Mehr lesen >](/pilze/schizopora-paradoxa-veränderlicher-spaltporling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/mycena_meliigena_02_uvs.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 17.12.2026: : Kaum ist es bei uns im Dezember mit bis zu 10°C ungewöhnlich warm geworden, sind auch schon die ersten Pilze da. Darunter ein aktueller [Fundkorbpilz](AA "Glossar-"). Er ist mir als helle Fleckchen in moosiger Rasenfläche in unserer Dietzenbacher Parkanlage aufgefallen. Bei näherer Betrachtung hat sich der etwa 3 mm große Winzling als Schüsselförmiger Adermoosling *Arrhenia retiruga* verraten. Wichtiges Kennzeichen neben der hellgrauen Farbe und der papierdünnen schalenförmigen Fruchtkörper: die Unterseiten sind glatt. (Dieter Gewalt) [Mehr lesen >](/pilze/arrhenia-retiruga-schüsselförmiger-adermoosling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/hypoxylon_fuscum_03_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-16.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist die Rotbraune Kohlenbeere *Hypoxylon fuscum*. Dieser kleine [Pyrenomyzet](<Pyrenomyzeten "Glossar">) ist ganzjährig vor allem auf der Rinde toter Äste von Hasel und Erle zu finden, seltener an anderen Laubhölzern. Das Substrat ist zumindest eine wichtige Bestimmungshilfe, wenngleich manche Kohlenbeeren nur anhand mikroskopischer Merkmale sicher zu identifizieren sind. *Hypoxylon fuscum* hat glatte, seitlich abgeflachte Sporen mit den Maßen 12 - 15 x 5 - 7 µm.  (Dieter Gewalt) [Mehr lesen >](/pilze/hypoxylon-fuscum-rotbraune-kohlenbeere)
 
 <div style="clear:  both"></div>
 
