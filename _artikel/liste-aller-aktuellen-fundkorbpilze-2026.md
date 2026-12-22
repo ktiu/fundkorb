@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-22.12.2026: [Mycena meliigena - Rötlicher Rindenhelmling](/pilze/mycena-meliigena-rötlicher-rindenhelmling)  
+23.12.2026: [Schizopora paradoxa - Veränderlicher Spaltporling](/pilze/schizopora-paradoxa-veränderlicher-spaltporling)  
+22.12.2026: [Mycena meliigena - Rötlicher Rindenhelmling](/pilze/mycena-meliigena-rötlicher-rindenhelmling)\
 21.12.2026: [Postia tephroleuca - Grauweißer Saftporling](/pilze/postia-tephroleuca-grauweißer-saftporling)\
 20.12.2026: [Chondrostereum purpureum - Violetter Schichtpilz](/pilze/chondrostereum-purpureum-violetter-schichtpilz)\
 19.12.2026: [Phlebia radiata - Orangeroter Kammpilz](/pilze/phlebia-radiata-orangeroter-kammpilz)\
