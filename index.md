@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/panellus_serotinus_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+24.12.2026: Aktueller Weihnachts- und [Fundkorbpilz](AA "Glossar-") ist der Gelbstielige Muschelseitling *Panellus serotinus*. Er wächst manchmal gemeinsam mit [Austernseitlingen](/pilze/pleurotus-ostreatus-austernseitling) am selben Buchenstamm und soll sogar schon mit diesem verwechselt worden sein. Das wäre fast schon so, als könnte man einen Apfel nicht von einer Orange unterscheiden. Schlimme Folgen hätte die Verwechslung nicht, aber ein mit dem Austernseitling vergleichbarer Pilzgenuss wäre nicht zu erwarten. (Dieter Gewalt) [Mehr lesen >](/pilze/panellus-serotinus-gelbstieliger-muschelseitling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/schizopora_paradoxa_03_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 18.12.2026: Der hier abgebildete aktuelle [Fundkorbpilz](AA "Glossar-") stammt von einer Exkursion im Frankfurter Stadtwald nahe dem Maunzenweiher. Sein Name: Braune Borstentramete *Coriolopsis gallica*. Er wuchs [semipileat](semipileat "Glossar") mit abstehenden Hutkanten an einem toten, noch berindeten Buchenstamm, an dem er die Unterseite auf einer Länge von ca. 50 cm überzog und nur an der Stammseite abstehende Hutkanten bildete. (Dieter Gewalt) [Mehr lesen >](/pilze/coriolopsis-gallica-braune-borstentramete)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/arrhenia-retiruga_02_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-17.12.2026: : Kaum ist es bei uns im Dezember mit bis zu 10°C ungewöhnlich warm geworden, sind auch schon die ersten Pilze da. Darunter ein aktueller [Fundkorbpilz](AA "Glossar-"). Er ist mir als helle Fleckchen in moosiger Rasenfläche in unserer Dietzenbacher Parkanlage aufgefallen. Bei näherer Betrachtung hat sich der etwa 3 mm große Winzling als Schüsselförmiger Adermoosling *Arrhenia retiruga* verraten. Wichtiges Kennzeichen neben der hellgrauen Farbe und der papierdünnen schalenförmigen Fruchtkörper: die Unterseiten sind glatt. (Dieter Gewalt) [Mehr lesen >](/pilze/arrhenia-retiruga-schüsselförmiger-adermoosling)
 
 <div style="clear:  both"></div>
 
