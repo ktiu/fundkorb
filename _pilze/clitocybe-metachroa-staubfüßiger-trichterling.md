@@ -30,7 +30,7 @@ Die deutlich genabelten dünnfleischigen Hüte erreichen nur selten Durchmesser 
 Mikromerkmale:\
 Basidien viersporig, schlank keulig, 24 - 32 x 4,5 - 7 µm; Sporen glatt, elliptisch, mit Tropfen, 5,5 - 8 x 3 - 5 µm; keine Zysiden; Hutdeckschicht aus parallelen 1 - 3 µm breiten Hyphen; Schnallen vorhanden.
 
-Der Staubfüßige Trichterling *Clitocybe metachroa* ist eine realtiv häufige in ganz Deutschland verbreitete Art, vom Spätsommer bis in den Winter auffindbar und gilt als giftverdächtig. Ähnliche Arten sind sind vor allem:
-*Clitocybe georgiana* = Modrigriechender Trichterling
-[*Clitocybe phaeophthalma* = Ranziger Trichterling](/pilze/clitocybe-phaeophthalma-ranziger-trichterling)
+Der Staubfüßige Trichterling *Clitocybe metachroa* ist eine realtiv häufige in ganz Deutschland verbreitete Art, vom Spätsommer bis in den Winter auffindbar und gilt als giftverdächtig. Ähnliche Arten sind sind vor allem:  
+*Clitocybe georgiana* = Modrigriechender Trichterling  
+[*Clitocybe phaeophthalma* = Ranziger Trichterling](/pilze/clitocybe-phaeophthalma-ranziger-trichterling)  
 [*Clitocybe vibecina* = Geriefter Mehltrichterling](/pilze/clitocybe-vibecina-geriefter-mehltrichterling)
