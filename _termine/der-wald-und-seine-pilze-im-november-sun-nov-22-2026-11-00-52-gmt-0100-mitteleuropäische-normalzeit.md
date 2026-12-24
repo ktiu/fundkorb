@@ -14,4 +14,4 @@ Die Teilnahmegebühr für die etwa dreistündige Wanderung beträgt 25 Euro. Beg
 
 \-----
 
-(Falls der Anmelde-Button nicht funktionieren sollte, melden Sie sich bitte mit gewünschter Teilnehmerzahl per Main an dgewalt@web.de an. Für den Umstand bitte ich um Entschuldigung.)
+(Falls der Anmelde-Button nicht funktionieren sollte, melden Sie sich bitte mit gewünschter Teilnehmerzahl per Mail an dgewalt@web.de an. Für den Umstand bitte ich um Entschuldigung.)
