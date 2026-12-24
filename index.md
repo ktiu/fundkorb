@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/lenzites_adhaerens_03_us.jpg" %}
+{% include abbildung_ende.html %}
+
+25.12.2026: Auch mitten im Winter lohnt sich ein Blick auf Totholz. Unser aktueller [Fundkorbpilz](AA "Glossar-"), der Harzige Sägeblättling *Lentinus adhaerens* (neuer Name: *Neolentinus adhaerens*) erscheint nämlich vor allem in der kalten Jahreszeit. Er wuchs an stark zersetztem Nadelholz. Der Artname adhaerens bedeuet *„anhaftend“* und ist meist Programmm: Hut und Stiel sind typischerweise von klebrigem Harz überzogen. Nach den *„Sägezähnen“* an den Lamellenschneiden muss man dagegen meist mit der Lupe suchen. (Vitus Schäfftlein) [Mehr lesen >](/pilze/lentinus-adhaerens-harziger-sägeblättling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/panellus_serotinus_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 19.12.2026: Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Orangerote Kammpilz *Phlebia radiata*, hat sich unübersehbar mal wieder in unserer Dietzenbacher Parkanlage blicken lassen. Er gehört zweifellos zu den schönsten und auffälligsten Rindenpilzen. In seiner optimalen Entwicklungsphase ist er leicht und sicher durch Vergleich mit passenden Abbildungen zu erkennen. Was so aussieht wie auf dem Foto ist auch einer! (Dieter Gewalt) [Mehr lesen >](/pilze/phlebia-radiata-orangeroter-kammpilz)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/coriolopsis_gallica_05_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-18.12.2026: Der hier abgebildete aktuelle [Fundkorbpilz](AA "Glossar-") stammt von einer Exkursion im Frankfurter Stadtwald nahe dem Maunzenweiher. Sein Name: Braune Borstentramete *Coriolopsis gallica*. Er wuchs [semipileat](semipileat "Glossar") mit abstehenden Hutkanten an einem toten, noch berindeten Buchenstamm, an dem er die Unterseite auf einer Länge von ca. 50 cm überzog und nur an der Stammseite abstehende Hutkanten bildete. (Dieter Gewalt) [Mehr lesen >](/pilze/coriolopsis-gallica-braune-borstentramete)
 
 <div style="clear:  both"></div>
 
