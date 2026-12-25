@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/skeletocutis_carneogrisea_02_wp.jpg" %}
+{% include abbildung_ende.html %}
+
+26.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Fleischgraue Knorpelporling *Skeletocutis carneogrisea*. Seine Fruchtkörper bestehen meist aus mehreren zusammengewachsenen zwei bis drei cm breiten Hütchen und einem [resupinat](<resupinat "Glossar">) wachsenden Teil. Diese Art der Fruchtkörperbildung wird effus-reflex genannt. Im Rhein-Main-Gebiet ist der nicht überall häufige Pilz gut verbreitet und vor allem an toten Kiefernstämmen zu finden. (Dieter Gewalt) [Mehr lesen >](/pilze/skeletocutis-carneogrisea-fleischgrauer-knorpelporling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/lenzites_adhaerens_03_us.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,14 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 20.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist einer, der durch seine schöne violette Farbe auffällt. Der Violette Schichtpilz *Chondrostereum purpureum* ist ganzjährig an Laubhölzern zu finden, mit Abstand am häufigsten an Rotbuche. In unserer Dietzenbacher Parkanlage wächst er wie schon seit einigen Jahren am Stammgrund einer noch lebenden Birke. Das hier gezeigte Foto stammt von einem Stapel lagernder Buchenstämme. (Dieter Gewalt) [Mehr lesen >](/pilze/chondrostereum-purpureum-violetter-schichtpilz)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/phlebia_radiata_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-19.12.2026: Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Orangerote Kammpilz *Phlebia radiata*, hat sich unübersehbar mal wieder in unserer Dietzenbacher Parkanlage blicken lassen. Er gehört zweifellos zu den schönsten und auffälligsten Rindenpilzen. In seiner optimalen Entwicklungsphase ist er leicht und sicher durch Vergleich mit passenden Abbildungen zu erkennen. Was so aussieht wie auf dem Foto ist auch einer! (Dieter Gewalt) [Mehr lesen >](/pilze/phlebia-radiata-orangeroter-kammpilz)
 
 <div style="clear:  both"></div>
 
