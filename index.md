@@ -21,12 +21,12 @@ Hier geht's [zur Anmeldung >](/termine)
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/clitocybe_metachroa_01_md.png" nocrop=true %}
 {% include bild.html datei="/bilder/schizophyllum_amplum_01_dg.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/phacidium_lauri_01_vs.jpeg" nocrop=true %}
-{% include bild.html datei="/bilder/marasmius_hudsonii_01_xx.png" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Schizophyllum amplum](/pilze/schizophyllum-amplum-judasöhrchen-pappel-becherrindenschwamm) - - - - - - - - - - - - - [Phacidium lauri](/pilze/phacidium-lauri-lorbeer-schneepilz) - - - - - -  - - - - - - [Marasmius hudsonii](/pilze/marasmius-hudsonii-stechpalmen-schwindling)
+[Clitocybe metachroa](/pilze/clitocybe-metachroa-staubfüßiger-trichterling) - - - - - - - - - - - - - [Schizophyllum amplum](/pilze/schizophyllum-amplum-judasöhrchen-pappel-becherrindenschwamm) - - - - - - - - - - - - - [Phacidium lauri](/pilze/phacidium-lauri-lorbeer-schneepilz)
 
 **Aktueller Fundkorbpilz:**
 
