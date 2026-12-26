@@ -31,6 +31,14 @@ Hier geht's [zur Anmeldung >](/termine)
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/baeospora_myosura_04_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+27.12.2026: Viele Pilzfreunde fragen sich, wie unser aktueller [Fundkorbpilz](AA "Glossar-"), der Mäuseschwanzrübling *Baeospora myosura* zu seinem deutschen Namen gekommen ist. Mit den Mäuseschwänzchen sind vermutlich die dünnen Stiele gemeint, mit denen sie auf ihrem Substrat angewachsen sind. Dabei handelt es sich um Nadelbaumzapfen verschiedener Art, vor allem von Kiefern und Fichten, an denen er leicht mit einem der Zapfenrüblinge verwechselt werden könnte, zum Beispiel mit dem bitteren [Kiefernzapfenrübling Strobilurus tenacellus](/pilze/strobilurus-tenacellus-bitterer-kiefern-zapfenrübling). (Dieter Gewalt) [Mehr lesen >](/pilze/baeospora-myosura-mäuseschwanz-rübling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/skeletocutis_carneogrisea_02_wp.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -75,16 +83,6 @@ Hier geht's [zur Anmeldung >](/termine)
 {% include abbildung_ende.html %}
 
 21.12.2026: Es gibt einige weiße oder grauweißliche Saftporlinge, die ohne Beachtung mikroskopischer Merkmale nicht immer leicht zu unterscheiden sind. Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Grauweiße Saftporling *Postia tephroleuca*, gehört zu den dickfleischigen, nicht bitteren und niemals rein weißen Arten. Er ist nicht selten und wächst an totem Laubholz. Oft sind mehrere Hüte dachziegelig oder seitlich miteinander verwachsen. (Dieter Gewalt) [Mehr lesen >](/pilze/postia-tephroleuca-grauweißer-saftporling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/chondrostereum_purpureum_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-20.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist einer, der durch seine schöne violette Farbe auffällt. Der Violette Schichtpilz *Chondrostereum purpureum* ist ganzjährig an Laubhölzern zu finden, mit Abstand am häufigsten an Rotbuche. In unserer Dietzenbacher Parkanlage wächst er wie schon seit einigen Jahren am Stammgrund einer noch lebenden Birke. Das hier gezeigte Foto stammt von einem Stapel lagernder Buchenstämme. (Dieter Gewalt) [Mehr lesen >](/pilze/chondrostereum-purpureum-violetter-schichtpilz)
-
-<div style="clear:  both"></div>
 
 - - -
 
