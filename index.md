@@ -23,6 +23,14 @@ footer_scripts:
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/mycena_tintinnabulum_05_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+28.12.2026: Unser aktueller Fundkorbpilz passt sehr gut zur aktuellen Jahreszeit, auch wenn es gerade nicht besonders winterlich aussieht. Es ist der Winterhelmling *Mycena tintinnabulum*. Ob in kleineren Grüppchen oder vielhütigen Büscheln -  selbst Fröste können ihm nicht viel anhaben. Der botanische Artname *„tintinnabulum“*  ist lateinisch und bedeutet Glocke oder Klingel. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-tintinnabulum-winterhelmling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/baeospora_myosura_04_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -69,12 +77,6 @@ footer_scripts:
 22.12.2026: Rindenhelmlinge sind eine kleine Gruppe winziger Helmlinge, die leicht übersehen werden, aus der Nähe betrachtet aber ihre oft erstaunliche Schönheit offenbaren. In unserer Dietzenbacher Parkanlage sind fast alle Arten vor allem in der kalten Jahreszeit an Weiden und Ahornbäumen zu beobachten, so auch jetzt wieder unser aktueller [Fundkorbpilz](AA "Glossar-"), der leicht als Rötlicher Rindenhelmling *Mycena meliigena* zu identifizieren war. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-meliigena-rötlicher-rindenhelmling)
 
 <div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/postia_tephroleuca_01_nk.jpg" %}
-{% include abbildung_ende.html %}
-
-21.12.2026: Es gibt einige weiße oder grauweißliche Saftporlinge, die ohne Beachtung mikroskopischer Merkmale nicht immer leicht zu unterscheiden sind. Unser heutiger aktueller [Fundkorbpilz](AA "Glossar-"), der Grauweiße Saftporling *Postia tephroleuca*, gehört zu den dickfleischigen, nicht bitteren und niemals rein weißen Arten. Er ist nicht selten und wächst an totem Laubholz. Oft sind mehrere Hüte dachziegelig oder seitlich miteinander verwachsen. (Dieter Gewalt) [Mehr lesen >](/pilze/postia-tephroleuca-grauweißer-saftporling)
 
 - - -
 
