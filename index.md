@@ -26,7 +26,7 @@ footer_scripts:
 {% include bild.html datei="/bilder/mycena_tintinnabulum_05_dg.jpg" %}
 {% include abbildung_ende.html %}
 
-28.12.2026: Unser aktueller Fundkorbpilz passt sehr gut zur aktuellen Jahreszeit, auch wenn es gerade nicht besonders winterlich aussieht. Es ist der Winterhelmling *Mycena tintinnabulum*. Ob in kleineren Grüppchen oder vielhütigen Büscheln -  selbst Fröste können ihm nicht viel anhaben. Der botanische Artname *„tintinnabulum“*  ist lateinisch und bedeutet Glocke oder Klingel. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-tintinnabulum-winterhelmling)
+28.12.2026: Unser aktueller [Fundkorbpilz](AA "Glossar-") passt sehr gut zur aktuellen Jahreszeit, auch wenn es gerade nicht besonders winterlich aussieht. Es ist der Winterhelmling *Mycena tintinnabulum*. Ob in kleineren Grüppchen oder vielhütigen Büscheln -  selbst Fröste können ihm nicht viel anhaben. Der botanische Artname *„tintinnabulum“*  ist lateinisch und bedeutet Glocke oder Klingel. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-tintinnabulum-winterhelmling)
 
 <div style="clear:  both"></div>
 
