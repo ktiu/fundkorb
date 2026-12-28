@@ -18,7 +18,7 @@ footer_scripts:
 {% include bild.html datei="/bilder/schizophyllum_amplum_01_dg.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Baeospora myriadophylla](/pilze/baeospora-myriadophylla-tausendblatt) - - - - - - - - - - - - [Clitocybe metachroa](/pilze/clitocybe-metachroa-staubfüßiger-trichterling) - - - - - - - - - - - - [Schizophyllum amplum](/pilze/schizophyllum-amplum-judasöhrchen-pappel-becherrindenschwamm)
+[Baeospora myriadophylla](/pilze/baeospora-myriadophylla-tausendblatt) - - - - - - - - - - [Clitocybe metachroa](/pilze/clitocybe-metachroa-staubfüßiger-trichterling) - - - - - - - - - - [Schizophyllum amplum](/pilze/schizophyllum-amplum-judasöhrchen-pappel-becherrindenschwamm)
 
 **Aktueller Fundkorbpilz:**
 
