@@ -23,6 +23,14 @@ footer_scripts:
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/bulgaria_inquinans_03_jr.jpg" %}
+{% include abbildung_ende.html %}
+
+29.12.2026: Wenn man so etwas wie auf dem Foto an einem am Boden liegenden berindeten Eichenstamm sieht und beim Anfassen schmutzige Finger bekommt, ist der Fall so gut wie geklärt. Das kann kaum etwas anderes sein als unser aktueller [Fundkorbpilz](AA "Glossar-"), der Schmutzbecherling *Bulgaria inquinans*. Die teller- oder kreiselförmigen Fruchtkörper werden etwa 3 cm groß und können zu Hunderten auf einem einzigen Stamm vorkommen. Ihre übliche Vegetationsperiode geht jetzt allmählich dem Ende zu. (Dieter Gewalt) [Mehr lesen >](/pilze/bulgaria-inquinans-schmutzbecherling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/mycena_tintinnabulum_05_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -67,14 +75,6 @@ footer_scripts:
 {% include abbildung_ende.html %}
 
 23.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Veränderliche Spaltporling *Schizopora paradoxa*. Den Beinamen „veränderlich“ trägt dieser häufige, geradezu allgegenwärtige Pilz zurecht. Er ist so veränderlich, dass es schon paradox erscheint. Sein [Hymenium](Hymenium "Glossar") kann porig, [daedaloid](daedaloid "Glossar") lamellig oder so irregulär zerschlitzt sein, dass es fast schon stachelig aussieht und man glauben könnte, einen nicht bestimmbaren [Resupinatporling](resupinat "Glossar") vor sich zu haben. Er wächst auf toten Laubholzzweigen, -ästen oder -stämmen und verursacht im befallenen Holz eine Weißfäule. (Dieter Gewalt) [Mehr lesen >](/pilze/schizopora-paradoxa-veränderlicher-spaltporling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/mycena_meliigena_02_uvs.jpg" %}
-{% include abbildung_ende.html %}
-
-22.12.2026: Rindenhelmlinge sind eine kleine Gruppe winziger Helmlinge, die leicht übersehen werden, aus der Nähe betrachtet aber ihre oft erstaunliche Schönheit offenbaren. In unserer Dietzenbacher Parkanlage sind fast alle Arten vor allem in der kalten Jahreszeit an Weiden und Ahornbäumen zu beobachten, so auch jetzt wieder unser aktueller [Fundkorbpilz](AA "Glossar-"), der leicht als Rötlicher Rindenhelmling *Mycena meliigena* zu identifizieren war. (Dieter Gewalt) [Mehr lesen >](/pilze/mycena-meliigena-rötlicher-rindenhelmling)
 
 <div style="clear:  both"></div>
 
