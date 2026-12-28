@@ -5,6 +5,7 @@ beschreibung:
   referenz: "(Pers.) Norvell, Redhaed & Ammirati 1994 "
   familie: Hygrophoraceae
   erlaeuterung: grossula = dicklich
+  synonym: "Synonym: Camarophyllus grossulus"
 profil:
   aktualisiert: 2020-11-17
   autor_in: Dieter Gewalt
@@ -27,4 +28,4 @@ Der Pilz scheint eine Art zu sein, die gern spät im Jahr erscheint, etwa Septem
 {% include bild.html datei="/bilder/chrysomphalina_grossula_04_dg.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-Verwechselt werden könnte er u. a. mit dem [Geselligen Glöckchennabeling *Xeromphalina campanella*](/pilze/xeromphalina-campanella-geselliger-glöckchennabeling), dem [Olivgelben Goldnabeling Chrysomphalina grossula](/pilze/chrysomphalina-grossula-olivgelber-goldnabeling) und dem [Gelbblättrigen Nabeling Chrysomphalina strombodes](/pilze/chrysomphalina-strombodes-gelblättriger-nabeling).
+Erneut in unserer Parkanalge in Dietzenbach gefunden am 28. Dezember 2026. Verwechselt werden könnte er u. a. mit dem [Geselligen Glöckchennabeling *Xeromphalina campanella*](/pilze/xeromphalina-campanella-geselliger-glöckchennabeling), dem [Olivgelben Goldnabeling Chrysomphalina grossula](/pilze/chrysomphalina-grossula-olivgelber-goldnabeling) und dem [Gelbblättrigen Nabeling Chrysomphalina strombodes](/pilze/chrysomphalina-strombodes-gelblättriger-nabeling).
