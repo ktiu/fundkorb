@@ -3,7 +3,8 @@ titel: Liste aller aktuellen Fundkorbpilze 2026
 extract: "  "
 published: true
 ---
-28.12.2026: [Mycena tintinnabulum - Winterhelmling](/pilze/mycena-tintinnabulum-winterhelmling)  
+29.12.2026: [Bulgaria inquinans - Schmutzbecherling](/pilze/bulgaria-inquinans-schmutzbecherling)  
+28.12.2026: [Mycena tintinnabulum - Winterhelmling](/pilze/mycena-tintinnabulum-winterhelmling)\
 27.12.2026: [Baeospora myosura - Mäuseschwanz-Rübling](/pilze/baeospora-myosura-mäuseschwanz-rübling)\
 26.12.2026: [Skeletocutis carneogrisea - Fleischgrauer Knorpelporling](/pilze/skeletocutis-carneogrisea-fleischgrauer-knorpelporling)\
 25.12.2026: [Lentinus adhaerens - Harziger Sägeblättling](/pilze/lentinus-adhaerens-harziger-sägeblättling)\
