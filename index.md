@@ -23,6 +23,14 @@ footer_scripts:
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/chrysomphalina_grossula_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+30.12.2026: Kurz vor Jahresende einen so hübschen und dazu noch seltenen Pilz in unserer Dietzenbacher Parkanlage (wieder)zufinden, ist bemerkenswert. Dieser aktuelle [Fundkorbpilz](AA "Glossar-"), der Olivgelbe Goldnabeling *Chrysomphalina grossula*, hat neben seinem Erscheinungsbild ein weiteres auffälliges Merkmal. Er schmeckt bitter, auch wenn es zehn Sekunden dauern kann, bis man es merkt. Die späte Erscheingszeit ist nicht ungewöhnlich für diesen Pilz. Wir hatten ihn bereits im Dezember 1994 an etwa der gleichen Stelle entdeckt. (Dieter Gewalt) [Mehr lesen >](/pilze/chrysomphalina-grossula-olivgelber-goldnabeling)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/bulgaria_inquinans_03_jr.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -67,14 +75,6 @@ footer_scripts:
 {% include abbildung_ende.html %}
 
 24.12.2026: Aktueller Weihnachts- und [Fundkorbpilz](AA "Glossar-") ist der Gelbstielige Muschelseitling *Panellus serotinus*. Er wächst manchmal gemeinsam mit [Austernseitlingen](/pilze/pleurotus-ostreatus-austernseitling) am selben Buchenstamm und soll sogar schon mit diesem verwechselt worden sein. Das wäre fast schon so, als könnte man einen Apfel nicht von einer Orange unterscheiden. Schlimme Folgen hätte die Verwechslung nicht, aber ein mit dem Austernseitling vergleichbarer Pilzgenuss wäre nicht zu erwarten. (Dieter Gewalt) [Mehr lesen >](/pilze/panellus-serotinus-gelbstieliger-muschelseitling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/schizopora_paradoxa_03_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-23.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Veränderliche Spaltporling *Schizopora paradoxa*. Den Beinamen „veränderlich“ trägt dieser häufige, geradezu allgegenwärtige Pilz zurecht. Er ist so veränderlich, dass es schon paradox erscheint. Sein [Hymenium](Hymenium "Glossar") kann porig, [daedaloid](daedaloid "Glossar") lamellig oder so irregulär zerschlitzt sein, dass es fast schon stachelig aussieht und man glauben könnte, einen nicht bestimmbaren [Resupinatporling](resupinat "Glossar") vor sich zu haben. Er wächst auf toten Laubholzzweigen, -ästen oder -stämmen und verursacht im befallenen Holz eine Weißfäule. (Dieter Gewalt) [Mehr lesen >](/pilze/schizopora-paradoxa-veränderlicher-spaltporling)
 
 <div style="clear:  both"></div>
 
