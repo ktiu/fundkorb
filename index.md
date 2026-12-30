@@ -23,6 +23,14 @@ footer_scripts:
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/trametes_hirsuta_04_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+31.12.2026: Letzter aktueller [Fundkorbpilz](AA "Glossar-") des Jahres ist die Striegelige Tramete (*Trametes hirsuta*), ein häufiger Porling, der in kaum einem Laub- oder Mischwald fehlen dürfte. Seine feinfilzige oder auch gröber borstige Oberfläche ist häufig von Grünalgen bewachsen. Bei jungen Exemplaren lohnt es sich, mit dem Finger darüber zu streicheln. Man wird überrascht sein, wie angenehm samtig sie sich anfühlt. Die Fruchtkörper wachsen meist gesellig in Reihen an ihrem Substrat und stehen bis zu 5 cm von der Anwuchsstelle ab. (Dieter Gewalt) [Mehr lesen >](/pilze/trametes-hirsuta-striegelige-tramete)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/chrysomphalina_grossula_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -67,14 +75,6 @@ footer_scripts:
 {% include abbildung_ende.html %}
 
 25.12.2026: Auch mitten im Winter lohnt sich ein Blick auf Totholz. Unser aktueller [Fundkorbpilz](AA "Glossar-"), der Harzige Sägeblättling *Lentinus adhaerens* (neuer Name: *Neolentinus adhaerens*) erscheint nämlich vor allem in der kalten Jahreszeit. Er wuchs an stark zersetztem Nadelholz. Der Artname adhaerens bedeuet *„anhaftend“* und ist meist Programmm: Hut und Stiel sind typischerweise von klebrigem Harz überzogen. Nach den *„Sägezähnen“* an den Lamellenschneiden muss man dagegen meist mit der Lupe suchen. (Vitus Schäfftlein) [Mehr lesen >](/pilze/lentinus-adhaerens-harziger-sägeblättling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/panellus_serotinus_01_dg.jpg" %}
-{% include abbildung_ende.html %}
-
-24.12.2026: Aktueller Weihnachts- und [Fundkorbpilz](AA "Glossar-") ist der Gelbstielige Muschelseitling *Panellus serotinus*. Er wächst manchmal gemeinsam mit [Austernseitlingen](/pilze/pleurotus-ostreatus-austernseitling) am selben Buchenstamm und soll sogar schon mit diesem verwechselt worden sein. Das wäre fast schon so, als könnte man einen Apfel nicht von einer Orange unterscheiden. Schlimme Folgen hätte die Verwechslung nicht, aber ein mit dem Austernseitling vergleichbarer Pilzgenuss wäre nicht zu erwarten. (Dieter Gewalt) [Mehr lesen >](/pilze/panellus-serotinus-gelbstieliger-muschelseitling)
 
 <div style="clear:  both"></div>
 
