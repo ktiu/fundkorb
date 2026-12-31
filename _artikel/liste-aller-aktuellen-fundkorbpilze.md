@@ -1,5 +1,5 @@
 ---
-titel: Liste aller aktuellen Fundkorbpilze
+titel: Liste aller aktuellen Fundkorbpilze 2027
 autor_in: Dieter Gewalt
 published: true
 ---
