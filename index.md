@@ -80,7 +80,7 @@ footer_scripts:
 
 - - -
 
-[Liste aller aktuellen Fundkorbpilze 2027](</artikel/liste-aller-aktuellen-fundkorbpilze 2027>)
+[Liste aller aktuellen Fundkorbpilze 2027](/artikel/liste-aller-aktuellen-fundkorbpilze 2027)
 
 [Liste aller aktuellen Fundkorbpilze 2026](/artikel/liste-aller-aktuellen-fundkorbpilze-2026)
 
