@@ -23,6 +23,14 @@ footer_scripts:
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/auricularia_mesenterica_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+01.01.2027: Den ersten aktuellen [Fundkorbpilz](AA "Glossar-") des Jahres könnte man von oben betrachtet durchaus für eine Schmetterlingstramete halten. Anfassen genügt aber schon, um den Irrtum festzustellen. Er fühlt sich elastisch gelatinös an und seine grauliche Unterseite ist auf glattem Grund unregelmäßig faltig und könnte uns an ein [Judasohr](/pilze/auricularia-auricula-judae-judasohr) erinnern. In der Tat ist der Gezonte Ohrlappenpilz *Auricularia mesenterica* mit diesem nahe verwandt, aber im Gegensatz zu ihm für die Küche völlig ungeeignet.  (Dieter Gewalt) [Mehr lesen >](/pilze/auricularia-mesenterica-gezonter-ohrlappenpilz) 
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/trametes_hirsuta_04_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -67,14 +75,6 @@ footer_scripts:
 {% include abbildung_ende.html %}
 
 26.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Fleischgraue Knorpelporling *Skeletocutis carneogrisea*. Seine Fruchtkörper bestehen meist aus mehreren zusammengewachsenen zwei bis drei cm breiten Hütchen und einem [resupinat](<resupinat "Glossar">) wachsenden Teil. Diese Art der Fruchtkörperbildung wird effus-reflex genannt. Im Rhein-Main-Gebiet ist der nicht überall häufige Pilz gut verbreitet und vor allem an toten Kiefernstämmen zu finden. (Dieter Gewalt) [Mehr lesen >](/pilze/skeletocutis-carneogrisea-fleischgrauer-knorpelporling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/lenzites_adhaerens_03_us.jpg" %}
-{% include abbildung_ende.html %}
-
-25.12.2026: Auch mitten im Winter lohnt sich ein Blick auf Totholz. Unser aktueller [Fundkorbpilz](AA "Glossar-"), der Harzige Sägeblättling *Lentinus adhaerens* (neuer Name: *Neolentinus adhaerens*) erscheint nämlich vor allem in der kalten Jahreszeit. Er wuchs an stark zersetztem Nadelholz. Der Artname adhaerens bedeuet *„anhaftend“* und ist meist Programmm: Hut und Stiel sind typischerweise von klebrigem Harz überzogen. Nach den *„Sägezähnen“* an den Lamellenschneiden muss man dagegen meist mit der Lupe suchen. (Vitus Schäfftlein) [Mehr lesen >](/pilze/lentinus-adhaerens-harziger-sägeblättling)
 
 <div style="clear:  both"></div>
 
