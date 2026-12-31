@@ -34,7 +34,7 @@ literatur:
 
 Wer im Herbst oder Winter einen morschen, am Boden liegenden Ast umdreht, findet auf der Unterseite häufig einen dünnen, weißen Überzug, der aussieht, als hätte jemand Kalkfarbe auf das Holz gestrichen. Nicht selten verbirgt sich hinter einem solchen Belag der Weiße Rindenpilz, der auch Blätterüberwachsende Gewebehaut (*Athelia epiphylla agg.*) genannt wird.
 
-{% include abbildung_start.html stil="standard" %}
+{% include abbildung_start.html stil="mittel" %}
 {% include bild.html datei="/bilder/athelia_epiphylla_03_wi.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/athelia_epiphylla_04_wi.jpg" nocrop=true %}
 {% include abbildung_ende.html legende="2 Fotos von Gerhard Koller at Mushroom Observer, Wikipedia CC BY-SA 3.0" %}
