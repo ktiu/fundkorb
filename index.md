@@ -13,12 +13,12 @@ footer_scripts:
 **Neu im Fundkorb:**
 
 {% include abbildung_start.html stil="klein" %}
+{% include bild.html datei="/bilder/athelia_epiphylla_01_vs.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/baeospora_myriadophylla_01_md.jpg" nocrop=true %}
 {% include bild.html datei="/bilder/clitocybe_metachroa_01_md.png" nocrop=true %}
-{% include bild.html datei="/bilder/schizophyllum_amplum_01_dg.jpg" nocrop=true %}
 {% include abbildung_ende.html %}
 
-[Baeospora myriadophylla](/pilze/baeospora-myriadophylla-tausendblatt) - - - - - - - - - - [Clitocybe metachroa](/pilze/clitocybe-metachroa-staubfüßiger-trichterling) - - - - - - - - - - [Schizophyllum amplum](/pilze/schizophyllum-amplum-judasöhrchen-pappel-becherrindenschwamm)
+[Athelia epiphylla](/pilze/athelia-epiphylla-weißer-rindenpilz) - - - - - - - - - - - [Baeospora myriadophylla](/pilze/baeospora-myriadophylla-tausendblatt) - - - - - - - - - - - [Clitocybe metachroa](/pilze/clitocybe-metachroa-staubfüßiger-trichterling)
 
 **Aktueller Fundkorbpilz:**
 
