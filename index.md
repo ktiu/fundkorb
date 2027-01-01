@@ -23,6 +23,14 @@ footer_scripts:
 **Aktueller Fundkorbpilz:**
 
 {% include abbildung_start.html stil="fliessend" %}
+{% include bild.html datei="/bilder/ascodichaena_rugosa_01_dg.jpg" %}
+{% include abbildung_ende.html %}
+
+02.01.2027: Aktueller [Fundkorbpilz](AA "Glossar-") ist ein auffälliges schorfartiges Muster an Baumstämmen, das von Waldspaziergängern wahrscheinlich für eine krankhafte Veränderung der Buchenrinde gehalten wird. Dieser Rindenschorf ist in Wahrheit ein Schlauchpilz (*[Ascomyzet](Ascomyzeten "Glossar")*), der *Ascodichaena rugosa* heißt und zu einer Ordnung gehört, die tatsächlich [Flicklumpenartige](/verwandt/flicklumpenartige-rhytismatales) genannt wird. Er fehlt in keinem Rotbuchenbestand und wurde trotz seiner Häufigkeit erst 1977 von der Wissenschaft als Pilz erkannt und beschrieben. Die Flicklumpenartigen werden auch Runzelschorfartige (*Rhytismatales*) genannt und stellen eine ziemlich heterogene Gruppierung dar, der nur wenig Beachtung geschenkt wird.  (Dieter Gewalt) [Mehr lesen >](/pilze/ascodichaena-rugosa-buchen-rindenschorf)
+
+<div style="clear:  both"></div>
+
+{% include abbildung_start.html stil="fliessend" %}
 {% include bild.html datei="/bilder/auricularia_mesenterica_01_dg.jpg" %}
 {% include abbildung_ende.html %}
 
@@ -67,14 +75,6 @@ footer_scripts:
 {% include abbildung_ende.html %}
 
 27.12.2026: Viele Pilzfreunde fragen sich, wie unser aktueller [Fundkorbpilz](AA "Glossar-"), der Mäuseschwanzrübling *Baeospora myosura* zu seinem deutschen Namen gekommen ist. Mit den Mäuseschwänzchen sind vermutlich die dünnen Stiele gemeint, mit denen sie auf ihrem Substrat angewachsen sind. Dabei handelt es sich um Nadelbaumzapfen verschiedener Art, vor allem von Kiefern und Fichten, an denen er leicht mit einem der Zapfenrüblinge verwechselt werden könnte, zum Beispiel mit dem bitteren [Kiefernzapfenrübling Strobilurus tenacellus](/pilze/strobilurus-tenacellus-bitterer-kiefern-zapfenrübling). (Dieter Gewalt) [Mehr lesen >](/pilze/baeospora-myosura-mäuseschwanz-rübling)
-
-<div style="clear:  both"></div>
-
-{% include abbildung_start.html stil="fliessend" %}
-{% include bild.html datei="/bilder/skeletocutis_carneogrisea_02_wp.jpg" %}
-{% include abbildung_ende.html %}
-
-26.12.2026: Aktueller [Fundkorbpilz](AA "Glossar-") ist der Fleischgraue Knorpelporling *Skeletocutis carneogrisea*. Seine Fruchtkörper bestehen meist aus mehreren zusammengewachsenen zwei bis drei cm breiten Hütchen und einem [resupinat](<resupinat "Glossar">) wachsenden Teil. Diese Art der Fruchtkörperbildung wird effus-reflex genannt. Im Rhein-Main-Gebiet ist der nicht überall häufige Pilz gut verbreitet und vor allem an toten Kiefernstämmen zu finden. (Dieter Gewalt) [Mehr lesen >](/pilze/skeletocutis-carneogrisea-fleischgrauer-knorpelporling)
 
 <div style="clear:  both"></div>
 
